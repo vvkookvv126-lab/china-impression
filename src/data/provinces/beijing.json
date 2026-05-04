@@ -1,0 +1,684 @@
+{
+  "slug": "beijing",
+  "nameZh": "北京市",
+  "nameRu": "Пекин",
+  "regionZh": "华北地区",
+  "regionRu": "Северный Китай",
+  "heroImage": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Forbidden%20City%20-%20View%20from%20Coal%20Hill.jpg?width=1600",
+    "altZh": "从景山俯瞰故宫",
+    "altRu": "Вид на Запретный город с холма Цзиншань",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+    "author": "Pixelflake",
+    "license": "CC BY-SA 3.0",
+    "originalPageUrl": "https://en.wikipedia.org/wiki/Forbidden_City"
+  },
+  "summary": {
+    "zh": "北京市是中华人民共和国首都，全国政治、文化、国际交往与科技创新中心，也是拥有三千年建城史、八百余年建都史的世界历史名城。",
+    "ru": "Пекин — столица Китайской Народной Республики, политический, культурный, международный и научно-инновационный центр страны. Город с более чем трёхтысячелетней историей и более чем восьмисотлетней историей в качестве столицы."
+  },
+  "basicInfo": {
+    "administrativeLevelZh": "直辖市",
+    "administrativeLevelRu": "город центрального подчинения",
+    "area": {
+      "km2": 16410,
+      "noteZh": "约16,410平方公里",
+      "noteRu": "около 16 410 км²"
+    },
+    "population": {
+      "count": 21843000,
+      "year": 2023,
+      "sourceIds": ["src-bj-stats-2023"]
+    },
+    "capitalZh": "北京市（直辖市本级）",
+    "capitalRu": "город Пекин (центральный уровень подчинения)",
+    "sourceIds": ["src-bj-gov-overview", "src-bj-stats-2023"]
+  },
+  "history": {
+    "introZh": "北京有三千多年的建城史和八百多年的建都史，曾为辽南京、金中都、元大都、明北京、清京师，1949年中华人民共和国成立后定为首都，是世界少有的连续作为大一统王朝及现代国家首都的城市之一。",
+    "introRu": "Пекин насчитывает более 3 000 лет истории как город и более 800 лет как столица. Он был южной столицей Ляо, центральной столицей Цзинь, столицей Юань (Даду), Минской и Цинской империй, а с 1949 года является столицей КНР — один из немногих городов мира, на протяжении многих эпох сохраняющих столичный статус.",
+    "timeline": [
+      {
+        "year": "前1045",
+        "yearLabelZh": "公元前11世纪",
+        "yearLabelRu": "XI век до н. э.",
+        "titleZh": "燕国都城蓟",
+        "titleRu": "Цзи — столица царства Янь",
+        "descZh": "西周封燕，蓟成为燕国都城，是北京有文献记载的最早城邑。",
+        "descRu": "При династии Чжоу здесь располагалась столица царства Янь — Цзи, древнейший задокументированный город на месте современного Пекина.",
+        "sourceIds": ["src-bj-history-wp"]
+      },
+      {
+        "year": "1267",
+        "titleZh": "元大都建立",
+        "titleRu": "Основание Даду — столицы империи Юань",
+        "descZh": "忽必烈在金中都旧址东北另筑大都，奠定北京城方正布局，成为蒙元帝国与丝路贸易枢纽。",
+        "descRu": "Хубилай-хан построил северо-восточнее старой столицы Цзинь новый город Даду, заложив прямоугольную планировку Пекина. Город стал центром империи Юань и узлом Великого шёлкового пути.",
+        "sourceIds": ["src-bj-history-wp"]
+      },
+      {
+        "year": "1421",
+        "titleZh": "明朝迁都北京",
+        "titleRu": "Перенос столицы Минской империи в Пекин",
+        "descZh": "永乐皇帝正式迁都北京，营建紫禁城、天坛、社稷坛，确立了今日所见的明清北京中轴线格局。",
+        "descRu": "Император Юнлэ перенёс столицу империи Мин в Пекин, построил Запретный город, Храм Неба и Алтарь Земли, окончательно сформировав центральную ось города, видимую и сегодня.",
+        "sourceIds": ["src-bj-forbidden-city"]
+      },
+      {
+        "year": "1860—1900",
+        "titleZh": "近代列强入侵",
+        "titleRu": "Вторжения держав в новое время",
+        "descZh": "第二次鸦片战争期间英法联军焚毁圆明园，1900年八国联军占领北京，标志古都被卷入近代世界格局。",
+        "descRu": "Во время Второй опиумной войны англо-французские войска сожгли Юаньминъюань. В 1900 году альянс восьми держав занял Пекин — древняя столица оказалась втянута в новую мировую систему.",
+        "sourceIds": ["src-bj-history-wp"]
+      },
+      {
+        "year": "1949",
+        "titleZh": "中华人民共和国首都",
+        "titleRu": "Столица Китайской Народной Республики",
+        "descZh": "1949年10月1日，毛泽东在天安门城楼宣告中华人民共和国成立，北京成为新中国首都，开启现代化建设的新纪元。",
+        "descRu": "1 октября 1949 года Мао Цзэдун с трибуны Тяньаньмэнь провозгласил образование КНР. Пекин стал столицей нового государства, начав современный период развития.",
+        "sourceIds": ["src-bj-gov-overview"]
+      }
+    ]
+  },
+  "modernDevelopment": {
+    "introZh": "北京是国家科技创新中心、国际交往中心和文化中心，2008年夏季奥运会与2022年冬季奥运会均在此举办，使其成为全球唯一同时举办过夏奥与冬奥的城市。",
+    "introRu": "Пекин — национальный центр научно-технических инноваций, международного общения и культуры. Город принимал летние Олимпийские игры 2008 года и зимние 2022 года, став первым в мире городом, проведшим обе Олимпиады.",
+    "items": [
+      {
+        "titleZh": "中关村科技园区",
+        "titleRu": "Научно-технологический парк Чжунгуаньцунь",
+        "descZh": "中国第一个国家自主创新示范区，被誉为“中国硅谷”，聚集了人工智能、芯片、互联网、新能源车等众多前沿企业。",
+        "descRu": "Первый национальный демонстрационный район самостоятельных инноваций Китая, прозванный «китайской Силиконовой долиной». Здесь сосредоточены передовые компании в сфере ИИ, микросхем, интернет-сервисов и электромобилей.",
+        "category": "tech",
+        "sourceIds": ["src-bj-zgc"]
+      },
+      {
+        "titleZh": "高校与科研机构",
+        "titleRu": "Университеты и научные институты",
+        "descZh": "北京拥有北京大学、清华大学、中国科学院、中国工程院等百余所高等院校与国家级科研机构，是中国基础研究的核心。",
+        "descRu": "В Пекине находятся более ста высших учебных заведений и государственных научных учреждений, включая Пекинский университет, университет Цинхуа, Академию наук КНР и Академию инженерии — ядро китайской фундаментальной науки.",
+        "category": "tech",
+        "sourceIds": ["src-bj-gov-overview"]
+      },
+      {
+        "titleZh": "数字经济与文化创意",
+        "titleRu": "Цифровая экономика и креативные индустрии",
+        "descZh": "北京数字经济占GDP比重超过四成，互联网平台、影视、设计、出版等文化创意产业聚集，形成798、首钢园等代表性园区。",
+        "descRu": "Цифровая экономика составляет более 40 % ВРП Пекина. Здесь сосредоточены интернет-платформы, кино- и теле-индустрия, дизайн и издательство, а районы 798 и парка Шоуган стали знаковыми центрами креативных индустрий.",
+        "category": "economy",
+        "sourceIds": ["src-bj-stats-2023"]
+      },
+      {
+        "titleZh": "航天与高端制造",
+        "titleRu": "Космос и высокотехнологичное производство",
+        "descZh": "北京聚集中国航天科技集团、中国航天科工集团总部，承担载人航天、探月、北斗导航等国家级重大工程。",
+        "descRu": "В Пекине размещены штаб-квартиры корпораций CASC и CASIC. Город участвует в крупнейших национальных программах: пилотируемых космических полётах, лунной программе и спутниковой навигации Бэйдоу.",
+        "category": "infrastructure",
+        "sourceIds": ["src-bj-gov-overview"]
+      }
+    ]
+  },
+  "food": [
+    {
+      "nameZh": "北京烤鸭",
+      "nameRu": "Пекинская утка",
+      "descZh": "北京烤鸭是北京最具代表性的菜肴，以皮脆肉嫩、色泽红润著称。常见做法将整鸭挂入果木炉烤制，食用时片皮装盘，蘸甜面酱，配葱丝、黄瓜条卷入薄饼。",
+      "descRu": "Пекинская утка — самое знаменитое блюдо города. Она славится хрустящей кожицей и нежным мясом. Целую утку запекают в печи на фруктовых дровах, тонко нарезают, подают с тонкими блинчиками, сладким соусом тяньмяньцзян, зелёным луком и огурцом.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peking%20Duck%203.jpg?width=1000",
+        "altZh": "切好的北京烤鸭与蘸料",
+        "altRu": "Нарезанная пекинская утка с соусом",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Peking_Duck_3.jpg",
+        "author": "Photographer at the file page",
+        "license": "CC BY-SA 3.0",
+        "status": "needs-verification"
+      },
+      "tags": ["主菜", "传统名菜"],
+      "sourceIds": ["src-bj-cuisine-quanjude"]
+    },
+    {
+      "nameZh": "炸酱面",
+      "nameRu": "Лапша с соусом чжацзян",
+      "descZh": "炸酱面是老北京家常面食。手擀粗面煮熟，浇上以黄豆酱、甜面酱与五花肉炒制的“炸酱”，再配以黄瓜丝、豆芽、心里美萝卜等多色“面码儿”。",
+      "descRu": "Чжацзянмянь — традиционная домашняя лапша Пекина. Толстую пшеничную лапшу варят, заливают соусом чжацзян из соевой пасты, сладкого соуса и мелко нарезанной свинины, добавляют огурец, ростки сои и красную редьку — так называемые «миньмар» (овощные приправы).",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zhajiangmian%20after%20stirring%20at%20Fangzhuanchang%20%2820210115131416%29.jpg?width=1000",
+        "altZh": "搅拌后的炸酱面",
+        "altRu": "Перемешанная лапша чжацзян",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Zhajiangmian_after_stirring_at_Fangzhuanchang_(20210115131416).jpg",
+        "author": "N509FZ",
+        "license": "CC BY-SA 4.0"
+      },
+      "tags": ["面食", "家常"],
+      "sourceIds": ["src-bj-cuisine-overview"]
+    },
+    {
+      "nameZh": "涮羊肉",
+      "nameRu": "Шуан янжоу — пекинский бараний хот-пот",
+      "descZh": "老北京涮羊肉以铜锅炭火清水为汤底，将薄切羊肉片在沸水中迅速涮熟，再蘸由芝麻酱、韭菜花、腐乳等调成的麻酱蘸料食用，主打“原味”。",
+      "descRu": "В пекинском хот-поте «шуан янжоу» используют медный котёл на угольной горелке с прозрачным бульоном. Тонко нарезанную баранину опускают на несколько секунд в кипяток и едят, окуная в соус из кунжутной пасты, цветков чеснокового лука и ферментированного тофу. Цель — раскрыть естественный вкус мяса.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Instant-boiled%20mutton%20hot%20pot%20at%20Yangfang%20Shengli%20%2820200111153612%29.jpg?width=1000",
+        "altZh": "羊坊胜利的铜锅涮羊肉",
+        "altRu": "Шуан янжоу в медном котле, ресторан Янфан Шэнли",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Instant-boiled_mutton_hot_pot_at_Yangfang_Shengli_(20200111153612).jpg",
+        "author": "N509FZ",
+        "license": "CC BY-SA 4.0"
+      },
+      "tags": ["火锅", "冬季"],
+      "sourceIds": ["src-bj-cuisine-overview"]
+    },
+    {
+      "nameZh": "卤煮火烧",
+      "nameRu": "Лужу хошао",
+      "descZh": "卤煮火烧是老北京街头小吃，将猪小肠、猪肺与炸豆腐、火烧（圆形烙饼）一同放入卤汤煮制，咸香醇厚，配蒜泥与辣椒油食用。",
+      "descRu": "Лужу хошао — традиционная уличная закуска Пекина. Свиные кишки, лёгкие, обжаренный тофу и круглые лепёшки «хошао» долго томятся в ароматном бульоне. Подают с чесночной пастой и острым маслом, вкус — солёно-насыщенный.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luzhu%20Huoshao%20%2820191024192103%29.jpg?width=1000",
+        "altZh": "一碗卤煮火烧",
+        "altRu": "Чашка лужу хошао",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Luzhu_Huoshao_(20191024192103).jpg",
+        "author": "N509FZ",
+        "license": "CC BY-SA 4.0"
+      },
+      "tags": ["小吃"],
+      "sourceIds": ["src-bj-cuisine-overview"]
+    },
+    {
+      "nameZh": "豆汁儿",
+      "nameRu": "Доучжир — соевый напиток",
+      "descZh": "豆汁儿是用绿豆经发酵制成的传统饮品，色淡灰、味酸涩，是地道的老北京早餐，常配焦圈、咸菜食用，对外地人是“极具挑战”的味觉体验。",
+      "descRu": "Доучжир — традиционный пекинский напиток из ферментированной маша. Имеет серовато-белый цвет и кисловатый, слегка резкий вкус. Подают на завтрак с жареными колечками «цзяоцюань» и солёностями. Для приезжих вкус нередко непривычен.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Douzhi.JPG?width=1000",
+        "altZh": "一碗豆汁儿",
+        "altRu": "Чашка доучжир",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Douzhi.JPG",
+        "author": "Aliasdoufu",
+        "license": "CC BY-SA 3.0"
+      },
+      "tags": ["早餐", "传统饮品"],
+      "sourceIds": ["src-bj-cuisine-overview"]
+    }
+  ],
+  "transport": {
+    "introZh": "北京是中国最大的综合交通枢纽之一，拥有两座大型国际机场、五条以上高铁干线、全国最长的城市轨道交通网络以及完善的公共交通体系。",
+    "introRu": "Пекин — один из крупнейших транспортных узлов Китая: два международных аэропорта, более пяти магистралей высокоскоростных железных дорог, самая протяжённая в стране сеть городского рельсового транспорта и разветвлённая система общественного транспорта.",
+    "airports": [
+      {
+        "nameZh": "北京首都国际机场",
+        "nameRu": "Международный аэропорт Шоуду (Столица)",
+        "codeIATA": "PEK",
+        "codeICAO": "ZBAA",
+        "noteZh": "中国主要国际门户之一，旅客吞吐量长期位居全球前列。",
+        "noteRu": "Один из главных международных аэропортов Китая, по пассажиропотоку много лет в числе лидеров мира."
+      },
+      {
+        "nameZh": "北京大兴国际机场",
+        "nameRu": "Международный аэропорт Дасин",
+        "codeIATA": "PKX",
+        "codeICAO": "ZBAD",
+        "noteZh": "2019年投入运营，扎哈·哈迪德建筑事务所设计，是亚洲最大单体航站楼。",
+        "noteRu": "Открыт в 2019 году. Спроектирован бюро Заха Хадид. Имеет крупнейший в Азии единый терминал."
+      }
+    ],
+    "railwayStations": [
+      {
+        "nameZh": "北京站",
+        "nameRu": "Пекинский вокзал (Бэйцзинчжань)",
+        "noteZh": "1959年落成，主要承担京哈、津秦等普速与部分动车业务。",
+        "noteRu": "Построен в 1959 году. Обслуживает основные линии Пекин–Харбин, Тяньцзинь–Цинь и часть высокоскоростных поездов."
+      },
+      {
+        "nameZh": "北京南站",
+        "nameRu": "Южный вокзал Пекина (Бэйцзинбэй-нанчжань)",
+        "noteZh": "京沪、京津城际高铁始发站，单日发送旅客可超过30万人次。",
+        "noteRu": "Начальная станция магистралей Пекин–Шанхай и Пекин–Тяньцзинь. Суточный пассажиропоток превышает 300 000 человек."
+      },
+      {
+        "nameZh": "北京西站",
+        "nameRu": "Западный вокзал Пекина",
+        "noteZh": "京广、京九等南向干线主要枢纽。",
+        "noteRu": "Главный узел южных направлений: магистралей Пекин–Гуанчжоу и Пекин–Цзюлун."
+      },
+      {
+        "nameZh": "北京朝阳站",
+        "nameRu": "Вокзал Чаоян",
+        "noteZh": "京沈高铁北京端，2021年全面投入运营。",
+        "noteRu": "Северная конечная высокоскоростной магистрали Пекин–Шэньян, открыт в 2021 году."
+      }
+    ],
+    "urbanTransport": [
+      {
+        "nameZh": "北京地铁",
+        "nameRu": "Пекинский метрополитен",
+        "descZh": "运营线路27条以上，运营里程逾800公里，是中国线网最复杂的城市轨道交通系统之一。",
+        "descRu": "Более 27 линий и свыше 800 км путей. Одна из самых сложных систем городского рельсового транспорта в Китае."
+      },
+      {
+        "nameZh": "公交车",
+        "nameRu": "Автобусная сеть",
+        "descZh": "覆盖全市的公共汽车与电车网络，含夜间专线，单一票价低廉。",
+        "descRu": "Автобусы и троллейбусы покрывают весь город, включая ночные маршруты. Тарифы остаются низкими."
+      },
+      {
+        "nameZh": "市郊铁路",
+        "nameRu": "Пригородные железные дороги",
+        "descZh": "S2、S5等线路连接市区与延庆、怀柔、密云等远郊。",
+        "descRu": "Линии S2, S5 и др. соединяют центр со внешними округами Яньцин, Хуайжоу, Миюнь."
+      },
+      {
+        "nameZh": "出租与网约车",
+        "nameRu": "Такси и сервисы вызова автомобилей",
+        "descZh": "出租车以现代品牌为主，使用打车 App（如滴滴）方便快捷，可绑定支付宝、微信。",
+        "descRu": "Такси преимущественно современных брендов. Удобно вызывать через приложения (DiDi и др.) с оплатой через Alipay или WeChat."
+      }
+    ],
+    "travelTips": [
+      {
+        "tipZh": "旅游季尽量提前在“铁路12306”或景区官网预约门票与车票。",
+        "tipRu": "В туристический сезон билеты на поезд и в достопримечательности лучше бронировать заранее на 12306 или сайтах объектов."
+      },
+      {
+        "tipZh": "故宫、长城等热门景点设有预约名额，建议规划早班次入园。",
+        "tipRu": "В Запретный город, на Великую стену и другие популярные объекты ввод по предварительной брони. Лучше выбирать ранние сеансы."
+      },
+      {
+        "tipZh": "市内出行优先地铁或公交，二环内打车在晚高峰可能耗时较长。",
+        "tipRu": "В городе удобнее пользоваться метро или автобусами. Такси в часы пик внутри Второго кольца может ехать долго."
+      },
+      {
+        "tipZh": "进入地铁、火车站需安检，行李含液体、刀具需注意规定。",
+        "tipRu": "Перед входом в метро и на вокзалы проводится досмотр. Обратите внимание на правила провоза жидкостей и колющих предметов."
+      }
+    ],
+    "futureApiReady": true,
+    "possibleApis": ["高德地图 API", "百度地图 API", "12306 公开数据"]
+  },
+  "cities": [
+    {
+      "nameZh": "东城区",
+      "nameRu": "Район Дунчэн",
+      "pinyin": "Dongcheng",
+      "descZh": "北京市核心城区之一，故宫、天安门、王府井、雍和宫均位于辖区，是北京历史文化的中轴线核心。",
+      "descRu": "Один из центральных районов Пекина: Запретный город, площадь Тяньаньмэнь, Ванфуцзин и храм Юнхэ — всё это его территория, ядро исторической оси города.",
+      "isCapital": true,
+      "sourceIds": ["src-bj-gov-overview"]
+    },
+    {
+      "nameZh": "西城区",
+      "nameRu": "Район Сичэн",
+      "pinyin": "Xicheng",
+      "descZh": "中央政府机关聚集区，金融街、北海、什刹海皆在此，与东城共同构成首都功能核心区。",
+      "descRu": "Район сосредоточения центральных государственных учреждений. Здесь находятся финансовый квартал Цзиньжунцзе, парк Бэйхай и озёра Шичахай. Вместе с Дунчэном образует функциональное ядро столицы.",
+      "sourceIds": ["src-bj-gov-overview"]
+    },
+    {
+      "nameZh": "朝阳区",
+      "nameRu": "Район Чаоян",
+      "pinyin": "Chaoyang",
+      "descZh": "面积最大的中心城区之一，CBD、国贸、三里屯、奥林匹克公园、使馆区集中于此，是国际化与商业最活跃的城区。",
+      "descRu": "Один из самых крупных центральных районов: ЦДР, торговый центр Гомао, район Саньлитунь, Олимпийский парк, посольский квартал. Самый интернациональный и деловой район столицы.",
+      "sourceIds": ["src-bj-gov-overview"]
+    },
+    {
+      "nameZh": "海淀区",
+      "nameRu": "Район Хайдянь",
+      "pinyin": "Haidian",
+      "descZh": "中关村科技园核心，拥有北京大学、清华大学、人民大学等众多高校，是科技与教育第一区。",
+      "descRu": "Сердце технопарка Чжунгуаньцунь. Здесь Пекинский, Цинхуа, Народный университеты — главный научно-образовательный район.",
+      "sourceIds": ["src-bj-gov-overview", "src-bj-zgc"]
+    },
+    {
+      "nameZh": "丰台区",
+      "nameRu": "Район Фэнтай",
+      "pinyin": "Fengtai",
+      "descZh": "南部综合交通枢纽，北京西站、北京南站、丰台火车站均位于此，承载主要铁路集散功能。",
+      "descRu": "Южный транспортный узел: Западный, Южный и Фэнтайский железнодорожные вокзалы. Ключевая зона для прибытия и отправления поездов.",
+      "sourceIds": ["src-bj-gov-overview"]
+    },
+    {
+      "nameZh": "石景山区",
+      "nameRu": "Район Шицзиншань",
+      "pinyin": "Shijingshan",
+      "descZh": "首钢老厂区所在地，2022年冬奥会大跳台等场馆在此，是北京西部重要的工业转型与文体新区。",
+      "descRu": "Здесь находятся бывшие сталелитейные предприятия Шоуган и трамплин Биг-Эйр зимней Олимпиады 2022 года. Главная зона западного Пекина по реновации индустриальных территорий.",
+      "sourceIds": ["src-bj-gov-overview"]
+    },
+    {
+      "nameZh": "通州区",
+      "nameRu": "Район Тунчжоу",
+      "pinyin": "Tongzhou",
+      "descZh": "北京城市副中心所在地，承载部分市级行政机关迁入，京杭大运河北端在此。",
+      "descRu": "Здесь расположен «городской подцентр» Пекина: сюда переносится часть городских органов. Северная конечная Великого канала Пекин–Ханчжоу.",
+      "sourceIds": ["src-bj-gov-overview"]
+    },
+    {
+      "nameZh": "大兴区",
+      "nameRu": "Район Дасин",
+      "pinyin": "Daxing",
+      "descZh": "北京大兴国际机场所在地，国家级临空经济示范区，与河北雄安新区毗邻。",
+      "descRu": "Здесь находится международный аэропорт Дасин и национальная демонстрационная зона прижимной экономики. Граничит с зоной Сюнъань (провинция Хэбэй).",
+      "sourceIds": ["src-bj-gov-overview"]
+    },
+    {
+      "nameZh": "昌平区",
+      "nameRu": "Район Чанпин",
+      "pinyin": "Changping",
+      "descZh": "明十三陵、居庸关、龙脉所在地，南部回龙观、天通苑是大型居住组团。",
+      "descRu": "Здесь находятся минские гробницы Шисаньлин и застава Цзюйюнгуань — «драконья жила». На юге — крупные жилые кварталы Хуэйлунгуань и Тяньтунъюань.",
+      "sourceIds": ["src-bj-gov-overview"]
+    },
+    {
+      "nameZh": "顺义区",
+      "nameRu": "Район Шуньи",
+      "pinyin": "Shunyi",
+      "descZh": "北京首都国际机场及临空产业园所在地，国际化居住与制造业集中。",
+      "descRu": "Здесь столичный аэропорт Шоуду и связанная промышленная зона. Сосредоточены международные жилые комплексы и производство.",
+      "sourceIds": ["src-bj-gov-overview"]
+    }
+  ],
+  "attractions": [
+    {
+      "nameZh": "故宫（紫禁城）",
+      "nameRu": "Запретный город (музей Гугун)",
+      "descZh": "明清两代皇宫，世界上现存规模最大、保存最完整的木质结构古建筑群，1987年列入世界文化遗产。馆藏文物逾180万件。",
+      "descRu": "Императорский дворец династий Мин и Цин — крупнейший в мире сохранившийся комплекс деревянной архитектуры. Включён в список Всемирного наследия ЮНЕСКО в 1987 году. Хранит более 1,8 млн экспонатов.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunset%20of%20the%20Forbidden%20City%202006.JPG?width=1200",
+        "altZh": "夕阳下的故宫",
+        "altRu": "Запретный город на закате",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_of_the_Forbidden_City_2006.JPG",
+        "author": "Pubuhan",
+        "license": "CC BY-SA 3.0"
+      },
+      "category": "historical",
+      "unesco": true,
+      "locationZh": "北京市东城区景山前街4号",
+      "locationRu": "Дунчэн, Цзиншань Цяньцзе, 4",
+      "sourceIds": ["src-bj-forbidden-city", "src-unesco-forbidden-city"]
+    },
+    {
+      "nameZh": "万里长城（八达岭段）",
+      "nameRu": "Великая Китайская стена (участок Бадалин)",
+      "descZh": "八达岭是明长城最具代表性的段落，海拔1015米，因关隘险要、保存完整而闻名，距北京市区约70公里。1987年列入世界文化遗产。",
+      "descRu": "Бадалин — самый известный участок Минской стены. Высота 1015 м, узкий стратегический проход, отлично сохранился. Расположен в 70 км от центра Пекина. Включён в список ЮНЕСКО в 1987 году.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Wall%20of%20China%20July%202006.JPG?width=1200",
+        "altZh": "八达岭长城远景",
+        "altRu": "Панорама стены Бадалин",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG",
+        "author": "Samxli",
+        "license": "CC BY-SA 3.0"
+      },
+      "category": "historical",
+      "unesco": true,
+      "locationZh": "北京市延庆区八达岭镇",
+      "locationRu": "Яньцин, посёлок Бадалин",
+      "sourceIds": ["src-unesco-great-wall"]
+    },
+    {
+      "nameZh": "天坛",
+      "nameRu": "Храм Неба (Тяньтань)",
+      "descZh": "明清两代皇帝祭天祈年的礼仪建筑群。圆形祈年殿三重蓝色琉璃瓦顶象征苍穹，是中国古代宇宙观的建筑典范。1998年列入世界文化遗产。",
+      "descRu": "Комплекс жертвоприношений Небу династий Мин и Цин. Круглый зал Циняньдянь с тройной лазурной крышей символизирует небо — образец архитектурного воплощения китайской космологии. ЮНЕСКО, 1998 год.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hall%20of%20Prayer%20for%20Good%20Harvest.JPG?width=1200",
+        "altZh": "祈年殿",
+        "altRu": "Зал Циняньдянь",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Hall_of_Prayer_for_Good_Harvest.JPG",
+        "author": "Saad Akhtar",
+        "license": "CC BY 2.0"
+      },
+      "category": "religious",
+      "unesco": true,
+      "locationZh": "北京市东城区天坛东里甲1号",
+      "locationRu": "Дунчэн, Тяньтань Дунли цзя 1",
+      "sourceIds": ["src-unesco-temple-heaven"]
+    },
+    {
+      "nameZh": "颐和园",
+      "nameRu": "Летний дворец (Иэхэюань)",
+      "descZh": "清代皇家园林，由万寿山、昆明湖与长廊、佛香阁等组成，是中国现存最完整的皇家园林，1998年列入世界文化遗产。",
+      "descRu": "Императорский парк династии Цин: гора Ваньшоу, озеро Куньмин, Длинная галерея, павильон Фосянгэ. Самый полный сохранившийся императорский сад Китая. ЮНЕСКО, 1998 год.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Longevity%20Hill%20of%20the%20Summer%20Palace.jpg?width=1200",
+        "altZh": "颐和园万寿山与昆明湖",
+        "altRu": "Гора Ваньшоу и озеро Куньмин",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Longevity_Hill_of_the_Summer_Palace.jpg",
+        "author": "User on Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "status": "needs-verification"
+      },
+      "category": "historical",
+      "unesco": true,
+      "locationZh": "北京市海淀区新建宫门路19号",
+      "locationRu": "Хайдянь, Синьцзянь Гунмэнь Лу 19",
+      "sourceIds": ["src-unesco-summer-palace"]
+    },
+    {
+      "nameZh": "天安门广场",
+      "nameRu": "Площадь Тяньаньмэнь",
+      "descZh": "世界上最大的城市中心广场之一，北接天安门城楼，南连正阳门，是中国近现代历史与国家庆典的重要舞台。",
+      "descRu": "Одна из крупнейших в мире центральных городских площадей. На севере — ворота Тяньаньмэнь, на юге — ворота Чжэнъянмэнь. Главная площадка китайских национальных торжеств.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiananmen%20Square%204.jpg?width=1200",
+        "altZh": "天安门广场",
+        "altRu": "Площадь Тяньаньмэнь",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Tiananmen_Square_4.jpg",
+        "author": "Photographer at the file page",
+        "license": "CC BY-SA 3.0",
+        "status": "needs-verification"
+      },
+      "category": "historical",
+      "locationZh": "北京市东城区长安街",
+      "locationRu": "Дунчэн, проспект Чанъаньцзе",
+      "sourceIds": ["src-bj-gov-overview"]
+    },
+    {
+      "nameZh": "国家体育场（鸟巢）",
+      "nameRu": "Национальный стадион «Птичье гнездо»",
+      "descZh": "由瑞士建筑师赫尔佐格与德梅隆设计，2008年北京奥运会主体育场，2022年冬奥会开闭幕式继续在此举行。",
+      "descRu": "Спроектирован швейцарскими архитекторами Herzog & de Meuron. Главный стадион летней Олимпиады 2008 года, церемонии открытия и закрытия зимних Игр 2022 года также прошли здесь.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beijing%20national%20stadium.jpg?width=1200",
+        "altZh": "鸟巢国家体育场",
+        "altRu": "Стадион «Птичье гнездо»",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Beijing_national_stadium.jpg",
+        "author": "Peter23",
+        "license": "CC BY-SA 3.0"
+      },
+      "category": "modern",
+      "locationZh": "北京市朝阳区国家奥林匹克公园",
+      "locationRu": "Чаоян, Олимпийский парк",
+      "sourceIds": ["src-bj-gov-overview"]
+    }
+  ],
+  "nature": [
+    {
+      "nameZh": "香山公园",
+      "nameRu": "Парк Сяншань (Ароматные холмы)",
+      "descZh": "北京西郊著名风景区，因深秋黄栌红遍而被誉为“看红叶的最佳之处”，主峰鬼见愁海拔557米。",
+      "descRu": "Знаменитый парк на западной окраине Пекина. Поздней осенью склоны окрашиваются в багряно-красный цвет благодаря зарослям сумаха — лучшее место в городе для наблюдения за осенней листвой. Главная вершина Гуйцзяньчоу — 557 м.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Fragrant%20Hills%2C%20Beijing%20-%20panoramio.jpg?width=1200",
+        "altZh": "香山秋色",
+        "altRu": "Осень в парке Сяншань",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Fragrant_Hills,_Beijing_-_panoramio.jpg",
+        "author": "panoramio user",
+        "license": "CC BY 3.0"
+      },
+      "type": "mountain",
+      "sourceIds": ["src-bj-gov-overview"]
+    },
+    {
+      "nameZh": "北海公园",
+      "nameRu": "Парк Бэйхай",
+      "descZh": "辽金以来的皇家园林，以白塔与琼华岛闻名，是北京城内最具古典园林之美的水域。",
+      "descRu": "Императорский сад со времён Ляо и Цзинь. Знаменит Белой пагодой и островом Цюнхуа. Один из самых изысканных классических водных садов внутри Пекина.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beihai%20Park%20Br%C3%BCcke-20110104-RM-105624.jpg?width=1200",
+        "altZh": "北海公园白塔",
+        "altRu": "Белая пагода в парке Бэйхай",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Beihai_Park_Brücke-20110104-RM-105624.jpg",
+        "author": "Rolf Müller",
+        "license": "CC BY-SA 3.0"
+      },
+      "type": "lake",
+      "sourceIds": ["src-bj-gov-overview"]
+    },
+    {
+      "nameZh": "百花山",
+      "nameRu": "Гора Байхуашань",
+      "descZh": "位于北京西部，海拔1991米，是北京第三高峰。山顶夏季草甸开满野花，被誉为“百花山”，是华北重要的生态保护区。",
+      "descRu": "Расположена на западе Пекина. Высота 1991 м — третья по высоте вершина города. Летом альпийские луга усыпаны полевыми цветами, отсюда название «Гора ста цветов». Важный экологический заказник Северного Китая.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baihuashan.jpg?width=1200",
+        "altZh": "百花山顶草甸",
+        "altRu": "Альпийский луг на вершине Байхуашань",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Baihuashan.jpg",
+        "author": "uncertain — verify on file page",
+        "license": "uncertain",
+        "status": "needs-verification"
+      },
+      "type": "mountain",
+      "sourceIds": ["src-bj-gov-overview"]
+    },
+    {
+      "nameZh": "密云水库",
+      "nameRu": "Водохранилище Миюнь",
+      "descZh": "建成于1960年，是华北地区最大的水库之一，承担北京主要饮用水供应，周围山林秀丽，是首都重要的生态屏障。",
+      "descRu": "Построено в 1960 году, одно из крупнейших водохранилищ Северного Китая. Главный источник питьевой воды Пекина. Живописные горы и леса вокруг служат экологическим щитом столицы.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miyun%20Reservoir.jpg?width=1200",
+        "altZh": "密云水库远景",
+        "altRu": "Панорама Миюньского водохранилища",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Miyun_Reservoir.jpg",
+        "author": "uncertain — verify on file page",
+        "license": "uncertain",
+        "status": "needs-verification"
+      },
+      "type": "lake",
+      "sourceIds": ["src-bj-gov-overview"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-bj-gov-overview",
+      "titleZh": "北京市人民政府 — 北京市情",
+      "titleRu": "Народное правительство Пекина — Общие сведения о Пекине",
+      "url": "https://www.beijing.gov.cn/renwen/bjgk/",
+      "publisher": "北京市人民政府",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-bj-stats-2023",
+      "titleZh": "北京市统计局 — 2023 年北京市国民经济和社会发展统计公报",
+      "titleRu": "Бюро статистики Пекина — Статистический бюллетень за 2023 год",
+      "url": "https://tjj.beijing.gov.cn/",
+      "publisher": "北京市统计局",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-bj-history-wp",
+      "titleZh": "维基百科 — 北京历史",
+      "titleRu": "Википедия — История Пекина",
+      "url": "https://zh.wikipedia.org/wiki/北京市#历史",
+      "publisher": "Wikipedia",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-bj-forbidden-city",
+      "titleZh": "故宫博物院官网",
+      "titleRu": "Официальный сайт музея Гугун",
+      "url": "https://www.dpm.org.cn/Home.html",
+      "publisher": "故宫博物院 (The Palace Museum)",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-unesco-forbidden-city",
+      "titleZh": "UNESCO 世界遗产 — 明清皇宫",
+      "titleRu": "ЮНЕСКО — Императорские дворцы Мин и Цин",
+      "url": "https://whc.unesco.org/en/list/439/",
+      "publisher": "UNESCO World Heritage Centre",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-unesco-great-wall",
+      "titleZh": "UNESCO 世界遗产 — 长城",
+      "titleRu": "ЮНЕСКО — Великая Китайская стена",
+      "url": "https://whc.unesco.org/en/list/438/",
+      "publisher": "UNESCO World Heritage Centre",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-unesco-temple-heaven",
+      "titleZh": "UNESCO 世界遗产 — 天坛",
+      "titleRu": "ЮНЕСКО — Храм Неба",
+      "url": "https://whc.unesco.org/en/list/881/",
+      "publisher": "UNESCO World Heritage Centre",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-unesco-summer-palace",
+      "titleZh": "UNESCO 世界遗产 — 颐和园",
+      "titleRu": "ЮНЕСКО — Летний дворец",
+      "url": "https://whc.unesco.org/en/list/880/",
+      "publisher": "UNESCO World Heritage Centre",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-bj-zgc",
+      "titleZh": "中关村国家自主创新示范区官网",
+      "titleRu": "Официальный сайт демонстрационной зоны Чжунгуаньцунь",
+      "url": "http://zgc.gov.cn/",
+      "publisher": "中关村管委会",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-bj-cuisine-overview",
+      "titleZh": "中国烹饪协会 — 京菜介绍",
+      "titleRu": "Китайская кулинарная ассоциация — Пекинская кухня",
+      "url": "http://www.ccas.com.cn/",
+      "publisher": "中国烹饪协会",
+      "accessedDate": "2025-12-01",
+      "status": "needs-verification"
+    },
+    {
+      "id": "src-bj-cuisine-quanjude",
+      "titleZh": "全聚德官网 — 北京烤鸭历史",
+      "titleRu": "Официальный сайт «Цюаньцзюйдэ» — история пекинской утки",
+      "url": "https://www.quanjude.com.cn/",
+      "publisher": "中国全聚德（集团）股份有限公司",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    }
+  ]
+}

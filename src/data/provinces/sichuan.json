@@ -1,0 +1,685 @@
+{
+  "slug": "sichuan",
+  "nameZh": "四川省",
+  "nameRu": "Сычуань",
+  "regionZh": "西南地区",
+  "regionRu": "Юго-Западный Китай",
+  "heroImage": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jinding.jpg?width=1600",
+    "altZh": "峨眉山金顶",
+    "altRu": "Золотая вершина Эмэйшань",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Jinding.jpg",
+    "author": "Wikimedia user (см. файл-страницу)",
+    "license": "CC BY-SA 3.0",
+    "status": "needs-verification"
+  },
+  "summary": {
+    "zh": "四川省，简称“川”或“蜀”，位于中国西南，地势从西部的青藏高原过渡到东部成都平原，自古有“天府之国”之称，孕育了道教文化、川菜、三星堆与大熊猫等丰富的自然与人文遗产。",
+    "ru": "Провинция Сычуань (сокр. «Чуань» или «Шу») расположена на юго-западе Китая. Рельеф меняется от Тибетского нагорья на западе к Чэндуской равнине на востоке. Её исстари называют «Небесной кладовой». Здесь зародилась даосская традиция, сычуаньская кухня, культура Саньсиндуй и обитают большие панды."
+  },
+  "basicInfo": {
+    "administrativeLevelZh": "省",
+    "administrativeLevelRu": "провинция",
+    "area": {
+      "km2": 486000,
+      "noteZh": "约48.6万平方公里",
+      "noteRu": "около 486 000 км²"
+    },
+    "population": {
+      "count": 83740000,
+      "year": 2023,
+      "sourceIds": ["src-sc-stats-2023"]
+    },
+    "capitalZh": "成都市",
+    "capitalRu": "город Чэнду",
+    "sourceIds": ["src-sc-gov-overview", "src-sc-stats-2023"]
+  },
+  "history": {
+    "introZh": "四川的历史可追溯至距今约三千多年的古蜀文明，三星堆与金沙遗址的青铜与玉器揭示出独特的文化形态。秦设蜀郡奠定行政基础，汉唐以来成都平原为西南粮仓与文化中心，宋元后“四川”作为路、行省名称沿用至今。",
+    "introRu": "История Сычуани уходит к древнему царству Шу (около 3 000 лет назад). Бронза и нефрит из Саньсиндуй и Цзиньша свидетельствуют о самобытной культуре. Империя Цинь учредила здесь округ Шу, при Хань и Тан Чэндуская равнина стала зернохранилищем и культурным центром Юго-Запада, а с династий Сун и Юань утвердилось административное название «Сычуань».",
+    "timeline": [
+      {
+        "year": "前1200",
+        "yearLabelZh": "约公元前12世纪",
+        "yearLabelRu": "около XII века до н. э.",
+        "titleZh": "三星堆古蜀文明",
+        "titleRu": "Древняя культура Шу — Саньсиндуй",
+        "descZh": "三星堆遗址出土青铜大立人、纵目面具，展示与中原迥异的青铜艺术，证明长江上游存在高度发达的早期文明。",
+        "descRu": "Раскопки в Саньсиндуй дали бронзовые статуи «Стоящего человека» и маски с глазами на стеблях — искусство, отличное от центрально-китайского, что доказывает существование развитой ранней цивилизации в верховьях Янцзы.",
+        "sourceIds": ["src-sc-sanxingdui"]
+      },
+      {
+        "year": "前256",
+        "titleZh": "都江堰建成",
+        "titleRu": "Создание ирригационной системы Дуцзянъянь",
+        "descZh": "秦蜀郡守李冰父子主持修建都江堰，无坝引水分洪灌溉成都平原，至今仍在运行，2000年列入世界文化遗产。",
+        "descRu": "Под руководством наместника Ли Бина и его сына возведена система Дуцзянъянь — бесплотинный водозабор, разделяющий и направляющий воды для орошения Чэндуской равнины. Действует по сей день; в 2000 году включена в список ЮНЕСКО.",
+        "sourceIds": ["src-unesco-dujiangyan"]
+      },
+      {
+        "year": "221—263",
+        "titleZh": "三国蜀汉",
+        "titleRu": "Царство Шу-Хань эпохи Троецарствия",
+        "descZh": "刘备建立蜀汉，定都成都，诸葛亮治蜀，留下武侯祠、八阵图等三国遗迹，对四川文化影响深远。",
+        "descRu": "Лю Бэй основал царство Шу-Хань со столицей в Чэнду, где Чжугэ Лян проводил реформы. Памятники той эпохи — храм Учхоу, диаграммы Бачжэньту — стали важной частью культуры Сычуани.",
+        "sourceIds": ["src-sc-history-wp"]
+      },
+      {
+        "year": "1023—1024",
+        "titleZh": "世界最早纸币“交子”出现",
+        "titleRu": "Появление «цзяоцзы» — древнейших в мире бумажных денег",
+        "descZh": "北宋时期成都商人发行“交子”，是世界上最早的纸币，标志四川商品经济的高度发达。",
+        "descRu": "В эпоху Северной Сун купцы Чэнду выпустили «цзяоцзы» — первые в мире бумажные деньги, что говорит о высоком уровне товарной экономики Сычуани.",
+        "sourceIds": ["src-sc-history-wp"]
+      },
+      {
+        "year": "2008",
+        "titleZh": "汶川地震与重建",
+        "titleRu": "Землетрясение в Вэньчуане и восстановление",
+        "descZh": "5月12日汶川8.0级地震造成重大伤亡。灾后中国政府组织对口援建，至今四川灾区已建成现代化新城。",
+        "descRu": "12 мая произошло землетрясение магнитудой 8,0 в Вэньчуане с большими жертвами. Правительство КНР организовало шефскую помощь регионам; зоны бедствия превратились в современные города.",
+        "sourceIds": ["src-sc-history-wp"]
+      }
+    ]
+  },
+  "modernDevelopment": {
+    "introZh": "四川是中国西部经济、科技与交通枢纽，依托成渝地区双城经济圈，在电子信息、航空航天、清洁能源、生物医药等方面快速发展，被誉为中国西部新增长极。",
+    "introRu": "Сычуань — экономический, технологический и транспортный узел Запада Китая. На основе агломерации Чэнду–Чунцин здесь активно развиваются электроника, авиация и космонавтика, чистая энергетика и биомедицина. Регион называют «новой точкой роста» Запада страны.",
+    "items": [
+      {
+        "titleZh": "成渝地区双城经济圈",
+        "titleRu": "Агломерация Чэнду–Чунцин",
+        "descZh": "国家级战略，覆盖四川、重庆，重点建设国际门户枢纽、现代产业体系与科技创新中心。",
+        "descRu": "Стратегия национального уровня, охватывающая Сычуань и Чунцин. Приоритеты — международный транспортный хаб, современная индустриальная система и центр научно-технических инноваций.",
+        "category": "economy",
+        "sourceIds": ["src-sc-cycy"]
+      },
+      {
+        "titleZh": "电子信息与人工智能",
+        "titleRu": "Электроника и искусственный интеллект",
+        "descZh": "成都高新区聚集英特尔、京东方、华为等企业；天府软件园是国内重要软件出口基地。",
+        "descRu": "В научно-технической зоне Чэнду размещены Intel, BOE, Huawei и другие компании. Программный парк Тяньфу — один из крупнейших экспортных центров ПО в Китае.",
+        "category": "tech",
+        "sourceIds": ["src-sc-gov-overview"]
+      },
+      {
+        "titleZh": "航空航天与高端装备",
+        "titleRu": "Авиация, космос и высокотехнологичное оборудование",
+        "descZh": "四川拥有成飞、中国航发等核心企业；歼-20战机、C919航空材料部分由四川企业承担。",
+        "descRu": "В Сычуани работают Чэндуская авиастроительная корпорация и AECC. Здесь выпускают истребители J-20, а часть материалов для C919 также производится в провинции.",
+        "category": "tech",
+        "sourceIds": ["src-sc-gov-overview"]
+      },
+      {
+        "titleZh": "清洁能源与生态",
+        "titleRu": "Чистая энергетика и экология",
+        "descZh": "四川水电装机居全国第一，雅砻江、大渡河流域水电站群为东部输电主力，光伏、风电也在快速增长。",
+        "descRu": "По установленной мощности гидроэлектростанций Сычуань на первом месте в Китае. Каскады на реках Ялунцзян и Дадухэ обеспечивают передачу энергии на восток. Быстро растёт солнечная и ветровая генерация.",
+        "category": "infrastructure",
+        "sourceIds": ["src-sc-gov-overview"]
+      }
+    ]
+  },
+  "food": [
+    {
+      "nameZh": "麻婆豆腐",
+      "nameRu": "Мапо тофу",
+      "descZh": "源自清代成都陈麻婆豆腐店的家常川菜，以麻、辣、烫、嫩、鲜、香、酥七味著称，主料为豆腐与牛肉末。",
+      "descRu": "Домашнее блюдо сычуаньской кухни, появилось в Чэнду в эпоху Цин в лавке госпожи Чэнь Мапо. Знаменито семью вкусами: пощипыванием от сычуаньского перца, остротой, горячестью, нежностью, свежестью, ароматом и хрусткостью. Основа — тофу с говяжьим фаршем.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Authentic%20Mapo%20Tofu.jpg?width=1000",
+        "altZh": "麻婆豆腐",
+        "altRu": "Мапо тофу",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Authentic_Mapo_Tofu.jpg",
+        "author": "Wikimedia user",
+        "license": "CC BY-SA 4.0",
+        "status": "needs-verification"
+      },
+      "tags": ["川菜", "经典"],
+      "sourceIds": ["src-sc-cuisine"]
+    },
+    {
+      "nameZh": "四川火锅",
+      "nameRu": "Сычуаньский хот-пот",
+      "descZh": "以牛油与多种香料熬制的红汤为底，涮入毛肚、鸭肠、午餐肉、菌菇等，麻辣鲜香，是四川饮食文化的代表。",
+      "descRu": "Бульон на говяжьем жире со множеством специй. В нём отваривают коровий рубец, утиные кишки, мясные консервы, грибы и многое другое. Острый и ароматный — символ кулинарной культуры Сычуани.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sichuan-style%20hotpot.jpg?width=1000",
+        "altZh": "四川火锅红汤",
+        "altRu": "Красный бульон сычуаньского хот-пота",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sichuan-style_hotpot.jpg",
+        "author": "Wikimedia user",
+        "license": "CC BY-SA 3.0",
+        "status": "needs-verification"
+      },
+      "tags": ["火锅", "麻辣"],
+      "sourceIds": ["src-sc-cuisine"]
+    },
+    {
+      "nameZh": "担担面",
+      "nameRu": "Дань-дань мянь",
+      "descZh": "起源于自贡街头，由小贩挑担叫卖得名。面条配芝麻酱、辣油、花椒、肉臊与碎米芽菜，干拌或带少量汤汁食用。",
+      "descRu": "Появилась как уличная еда в городе Цзыгун: торговцы носили её на коромысле. Лапшу подают с кунжутной пастой, острым маслом, сычуаньским перцем, мясной заправкой и солёной зеленью. Едят сухой или с небольшим количеством бульона.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dandannoodles.jpg?width=1000",
+        "altZh": "担担面",
+        "altRu": "Дань-дань мянь",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Dandannoodles.jpg",
+        "author": "Wikimedia user",
+        "license": "CC BY-SA 3.0",
+        "status": "needs-verification"
+      },
+      "tags": ["面食"],
+      "sourceIds": ["src-sc-cuisine"]
+    },
+    {
+      "nameZh": "宫保鸡丁",
+      "nameRu": "Гунбао цзидин (курица гунбао)",
+      "descZh": "得名于清代四川总督丁宝桢的爵号，是融合鲁川黔三派的小炒菜。鸡丁、花生、干辣椒与花椒同炒，咸鲜微辣略带荔枝味。",
+      "descRu": "Название восходит к титулу Дин Баочжэня, наместника Сычуани при Цин. Это блюдо объединяет элементы шаньдунской, сычуаньской и гуйчжоуской кухонь. Куриное филе, арахис, сушёный перец и сычуаньский перец быстро обжаривают; вкус — солёно-сладкий с лёгкой остротой.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kung%20Pao%20Chicken%20at%20Yujiayan%20Restaurant%20%2820230510123120%29.jpg?width=1000",
+        "altZh": "宫保鸡丁",
+        "altRu": "Гунбао цзидин",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Kung_Pao_Chicken_at_Yujiayan_Restaurant_(20230510123120).jpg",
+        "author": "N509FZ",
+        "license": "CC BY-SA 4.0"
+      },
+      "tags": ["川菜", "经典"],
+      "sourceIds": ["src-sc-cuisine"]
+    },
+    {
+      "nameZh": "回锅肉",
+      "nameRu": "Хуэйго жоу — «дважды приготовленная свинина»",
+      "descZh": "先煮后炒的家常川菜，五花肉切薄片，配青蒜、豆瓣酱与豆豉，是四川人“家中第一菜”的代表。",
+      "descRu": "Домашнее блюдо сычуаньской кухни: свинину сначала отваривают, затем обжаривают тонкими ломтиками с зелёным луком-чесноком, бобовой пастой доубаньцзян и ферментированными бобами доучи. Часто называют «главным блюдом дома» в Сычуани.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Twice%20cooked%20pork%20of%20Gyoza-no-Manshu.jpg?width=1000",
+        "altZh": "回锅肉",
+        "altRu": "Хуэйго жоу",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Twice_cooked_pork_of_Gyoza-no-Manshu.jpg",
+        "author": "Wikimedia user",
+        "license": "CC BY-SA 3.0",
+        "status": "needs-verification"
+      },
+      "tags": ["川菜", "家常"],
+      "sourceIds": ["src-sc-cuisine"]
+    }
+  ],
+  "transport": {
+    "introZh": "四川是连接中国西部与中东部的核心枢纽，已形成多机场、多高铁干线与水陆并进的交通体系，成都双流与天府国际机场为西部国际门户。",
+    "introRu": "Сычуань — узел, соединяющий запад Китая с центральными и восточными регионами. Сложилась многоступенчатая система: несколько аэропортов, магистрали высокоскоростных железных дорог, развитые автодорожные и водные пути. Аэропорты Чэнду Шуанлю и Тяньфу — международные ворота на Запад.",
+    "airports": [
+      {
+        "nameZh": "成都双流国际机场",
+        "nameRu": "Международный аэропорт Чэнду Шуанлю",
+        "codeIATA": "CTU",
+        "codeICAO": "ZUUU",
+        "noteZh": "中国西南最大枢纽机场之一，与天府机场共同构建“一市两场”格局。",
+        "noteRu": "Один из крупнейших аэропортов Юго-Запада Китая. Вместе с аэропортом Тяньфу образует двух-аэропортовую систему."
+      },
+      {
+        "nameZh": "成都天府国际机场",
+        "nameRu": "Международный аэропорт Чэнду Тяньфу",
+        "codeIATA": "TFU",
+        "codeICAO": "ZUTF",
+        "noteZh": "2021年投运，占地面积约52平方公里，是“十三五”重点工程。",
+        "noteRu": "Введён в эксплуатацию в 2021 году, площадь около 52 км². Один из ключевых проектов 13-й пятилетки."
+      }
+    ],
+    "railwayStations": [
+      {
+        "nameZh": "成都东站",
+        "nameRu": "Восточный вокзал Чэнду",
+        "noteZh": "成渝、成贵、成兰高铁主要枢纽。",
+        "noteRu": "Главный узел магистралей Чэнду–Чунцин, Чэнду–Гуйян, Чэнду–Ланьчжоу."
+      },
+      {
+        "nameZh": "成都南站",
+        "nameRu": "Южный вокзал Чэнду",
+        "noteZh": "成昆、成贵、成都地铁交汇点。",
+        "noteRu": "Пересечение линии Чэнду–Куньмин, Чэнду–Гуйян и нескольких линий метро."
+      },
+      {
+        "nameZh": "重庆西站（成渝双枢纽相邻）",
+        "nameRu": "Западный вокзал Чунцин (соседний узел агломерации)",
+        "noteZh": "与成都东站构成成渝高铁双枢纽。",
+        "noteRu": "Вместе с Восточным вокзалом Чэнду формирует двойной узел магистрали Чэнду–Чунцин."
+      },
+      {
+        "nameZh": "西成高铁",
+        "nameRu": "ВСМ Сиань–Чэнду",
+        "noteZh": "穿越秦岭，使西安至成都最快3小时左右。",
+        "noteRu": "Проходит через Циньлинские горы, путь от Сианя до Чэнду составляет около 3 часов."
+      }
+    ],
+    "urbanTransport": [
+      {
+        "nameZh": "成都地铁",
+        "nameRu": "Метро Чэнду",
+        "descZh": "运营线路超过13条，运营里程跨入“五百公里俱乐部”，是中国西部最大的城市轨道交通系统。",
+        "descRu": "Более 13 действующих линий и свыше 500 км путей — крупнейшая система городского рельсового транспорта на Западе Китая."
+      },
+      {
+        "nameZh": "公交与有轨电车",
+        "nameRu": "Автобусы и трамваи",
+        "descZh": "覆盖城乡公交线路，部分新城建有现代有轨电车线路。",
+        "descRu": "Автобусы охватывают город и пригороды; в отдельных новых районах действуют современные трамвайные линии."
+      },
+      {
+        "nameZh": "网约车与共享单车",
+        "nameRu": "Такси-приложения и прокат велосипедов",
+        "descZh": "滴滴、美团等平台覆盖；共享单车遍布城市核心区，便于短距离出行。",
+        "descRu": "DiDi, Meituan и другие сервисы. Прокат велосипедов широко представлен в центре города и удобен для коротких поездок."
+      },
+      {
+        "nameZh": "城际铁路",
+        "nameRu": "Межгородские железные дороги",
+        "descZh": "成绵乐、成蒲、成灌等城际线路连接成都都市圈。",
+        "descRu": "Линии Чэнду–Мяньян–Лэшань, Чэнду–Пуцзян, Чэнду–Гуаньсянь связывают агломерацию столицы провинции."
+      }
+    ],
+    "travelTips": [
+      {
+        "tipZh": "九寨沟、稻城亚丁等高海拔景区需注意高原反应，建议预先适应海拔。",
+        "tipRu": "В Цзючжайгоу, Даочэн-Ядин и других высокогорьях возможна горная болезнь — желательно постепенно акклиматизироваться."
+      },
+      {
+        "tipZh": "夏秋为雨季，山区道路或临时管制，请关注交管信息。",
+        "tipRu": "Лето и осень — сезон дождей, на горных дорогах возможны временные ограничения. Следите за обновлениями ГИБДД."
+      },
+      {
+        "tipZh": "推荐高铁/航空 + 当地包车组合方式探访自然景区。",
+        "tipRu": "К природным объектам удобно добираться комбинированно: ВСМ или самолёт плюс местный заказной автомобиль."
+      },
+      {
+        "tipZh": "川菜辣度可灵活定制，餐馆通常提供“微辣/中辣/特辣”选择。",
+        "tipRu": "Остроту блюд сычуаньской кухни можно регулировать: в большинстве ресторанов предлагают варианты «слабо/средне/сильно острый»."
+      }
+    ],
+    "futureApiReady": true,
+    "possibleApis": ["高德地图 API", "百度地图 API", "12306 公开数据"]
+  },
+  "cities": [
+    {
+      "nameZh": "成都市",
+      "nameRu": "Чэнду",
+      "pinyin": "Chengdu",
+      "descZh": "四川省会，人口超2100万的特大城市，国家中心城市，川菜与三国文化中心。",
+      "descRu": "Столица Сычуани, сверхкрупный город с населением свыше 21 млн человек. Один из национальных центральных городов, центр сычуаньской кухни и «троецарственной» культуры.",
+      "isCapital": true,
+      "sourceIds": ["src-sc-gov-overview"]
+    },
+    {
+      "nameZh": "绵阳市",
+      "nameRu": "Мяньян",
+      "pinyin": "Mianyang",
+      "descZh": "中国唯一“科技城”，长虹、九院（中物院）等单位驻地，国防科技重镇。",
+      "descRu": "Единственный «научно-технический город» Китая. Здесь расположены Changhong и Китайский институт ядерной физики (CAEP) — важная база оборонной науки.",
+      "sourceIds": ["src-sc-gov-overview"]
+    },
+    {
+      "nameZh": "德阳市",
+      "nameRu": "Дэян",
+      "pinyin": "Deyang",
+      "descZh": "三星堆遗址所在地，重型机械、装备制造业基地。",
+      "descRu": "Здесь находится археологический памятник Саньсиндуй и крупная база тяжёлого машиностроения."
+    },
+    {
+      "nameZh": "乐山市",
+      "nameRu": "Лэшань",
+      "pinyin": "Leshan",
+      "descZh": "因乐山大佛与峨眉山闻名，是世界文化与自然双遗产之城。",
+      "descRu": "Известен Большим Буддой Лэшаня и горой Эмэйшань — городом двойного наследия ЮНЕСКО (культурного и природного).",
+      "sourceIds": ["src-unesco-emei"]
+    },
+    {
+      "nameZh": "宜宾市",
+      "nameRu": "Ибинь",
+      "pinyin": "Yibin",
+      "descZh": "长江上游起点，五粮液白酒之都，连接川滇黔交通要冲。",
+      "descRu": "Здесь начинается среднее течение Янцзы. «Винная столица» (Wuliangye) и важный узел между Сычуанью, Юньнанью и Гуйчжоу.",
+      "sourceIds": ["src-sc-gov-overview"]
+    },
+    {
+      "nameZh": "泸州市",
+      "nameRu": "Лучжоу",
+      "pinyin": "Luzhou",
+      "descZh": "“中国酒城”，泸州老窖出品地，沱江与长江交汇之处。",
+      "descRu": "«Винная столица Китая», родина бренда «Лучжоу Лаоцзяо». Город при впадении Тоцзян в Янцзы."
+    },
+    {
+      "nameZh": "南充市",
+      "nameRu": "Наньчун",
+      "pinyin": "Nanchong",
+      "descZh": "嘉陵江畔，三国文化与丝绸之都，川东北中心城市。",
+      "descRu": "Расположен на реке Цзялин. «Город шёлка» с традицией троецарствия, центр северо-восточной части провинции."
+    },
+    {
+      "nameZh": "达州市",
+      "nameRu": "Дачжоу",
+      "pinyin": "Dazhou",
+      "descZh": "川东天然气基地，连接重庆、陕西的物流枢纽。",
+      "descRu": "База добычи природного газа на востоке провинции. Логистический узел в направлении Чунцина и Шэньси."
+    },
+    {
+      "nameZh": "广元市",
+      "nameRu": "Гуанъюань",
+      "pinyin": "Guangyuan",
+      "descZh": "蜀道入川重要门户，剑门关、皇泽寺等三国与女皇文化遗址集中。",
+      "descRu": "«Ворота» древней дороги Шу. Здесь находятся застава Цзяньмэнь и храм Хуанцзэ — памятники эпохи Троецарствия и эпохи императрицы У Цзэтянь."
+    },
+    {
+      "nameZh": "雅安市",
+      "nameRu": "Яань",
+      "pinyin": "Yaan",
+      "descZh": "“雨城”，是大熊猫科学发现地碧峰峡所在地，川藏茶马古道起点之一。",
+      "descRu": "«Дождливый город». Здесь, в ущелье Бифэнся, был впервые научно описан большой панда. Один из истоков чайного пути из Сычуани в Тибет."
+    }
+  ],
+  "attractions": [
+    {
+      "nameZh": "峨眉山",
+      "nameRu": "Гора Эмэйшань",
+      "descZh": "四川省第一峰，海拔3099米，中国佛教四大名山之一，1996年与乐山大佛共同列入世界文化与自然双遗产。",
+      "descRu": "Первая по высоте вершина Сычуани (3099 м), одна из четырёх священных гор китайского буддизма. В 1996 году вместе с Большим Буддой Лэшаня внесена в список ЮНЕСКО как объект смешанного (культурного и природного) наследия.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jinding.jpg?width=1200",
+        "altZh": "峨眉山金顶",
+        "altRu": "Золотая вершина Эмэйшань",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Jinding.jpg",
+        "author": "Wikimedia user",
+        "license": "CC BY-SA 3.0",
+        "status": "needs-verification"
+      },
+      "category": "religious",
+      "unesco": true,
+      "locationZh": "四川省乐山市峨眉山市",
+      "locationRu": "Лэшань, городской уезд Эмэйшань",
+      "sourceIds": ["src-unesco-emei"]
+    },
+    {
+      "nameZh": "乐山大佛",
+      "nameRu": "Большой Будда в Лэшане",
+      "descZh": "建于唐代，凿于岷江、青衣江、大渡河三江交汇处崖壁，高71米，是世界上最大的石刻坐佛，1996年列入世界文化与自然双遗产。",
+      "descRu": "Создан при династии Тан в скале при слиянии рек Минь, Циньи и Дадухэ. Высота 71 м — крупнейшая в мире каменная сидящая статуя Будды. Включена в список ЮНЕСКО в 1996 году.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leshan%20Buddha%20Statue%20View.JPG?width=1200",
+        "altZh": "乐山大佛远景",
+        "altRu": "Большой Будда Лэшаня",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Leshan_Buddha_Statue_View.JPG",
+        "author": "Wikimedia user",
+        "license": "CC BY-SA 3.0",
+        "status": "needs-verification"
+      },
+      "category": "religious",
+      "unesco": true,
+      "locationZh": "四川省乐山市",
+      "locationRu": "Лэшань",
+      "sourceIds": ["src-unesco-emei"]
+    },
+    {
+      "nameZh": "九寨沟",
+      "nameRu": "Долина Цзючжайгоу",
+      "descZh": "由114个高山海子（湖泊）构成的喀斯特水景奇观，海拔2000—4500米，被誉为“童话世界”。1992年列入世界自然遗产。",
+      "descRu": "Долина из 114 высокогорных озёр-«хайцзы», карстовый водный пейзаж на высоте 2 000–4 500 м. Считается «сказочным миром». Включена в список ЮНЕСКО как природное наследие в 1992 году.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1%20jiuzhaigou%20valley%20wu%20hua%20hai%202011b.jpg?width=1200",
+        "altZh": "九寨沟五花海",
+        "altRu": "Озеро Ухуа в Цзючжайгоу",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg",
+        "author": "Chensiyuan",
+        "license": "CC BY-SA 4.0"
+      },
+      "category": "scenic",
+      "unesco": true,
+      "locationZh": "四川省阿坝藏族羌族自治州九寨沟县",
+      "locationRu": "Аба-Тибетско-Цянский авт. округ, уезд Цзючжайгоу",
+      "sourceIds": ["src-unesco-jiuzhaigou"]
+    },
+    {
+      "nameZh": "青城山",
+      "nameRu": "Гора Цинчэншань",
+      "descZh": "中国道教四大名山之一，相传为张道陵创立天师道之处，与都江堰共同列入世界文化遗产。",
+      "descRu": "Одна из четырёх священных гор даосизма. По преданию здесь Чжан Даолин основал «учение небесных наставников». Вместе с Дуцзянъянь включена в список ЮНЕСКО.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jianfu%20Palace%2C%20Mount%20Qingcheng%20%2854530903712%29.jpg?width=1200",
+        "altZh": "青城山建福宫",
+        "altRu": "Дворец Цзяньфу на горе Цинчэн",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Jianfu_Palace,_Mount_Qingcheng_(54530903712).jpg",
+        "author": "Wikimedia user",
+        "license": "CC BY-SA 4.0"
+      },
+      "category": "religious",
+      "unesco": true,
+      "locationZh": "四川省成都市都江堰市",
+      "locationRu": "Чэнду, городской уезд Дуцзянъянь",
+      "sourceIds": ["src-unesco-dujiangyan"]
+    },
+    {
+      "nameZh": "都江堰",
+      "nameRu": "Ирригационная система Дуцзянъянь",
+      "descZh": "公元前256年由李冰主持建造，至今仍在运行的无坝引水水利工程，使成都平原“水旱从人，不知饥馑”。",
+      "descRu": "Бесплотинная система отбора воды, построенная под руководством Ли Бина в 256 году до н. э. Действует до сих пор и обеспечивает Чэндускую равнину водой, избавляя её от засух и наводнений.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dujiang%20Weir.jpg?width=1200",
+        "altZh": "都江堰鸟瞰",
+        "altRu": "Дуцзянъянь с воздуха",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Dujiang_Weir.jpg",
+        "author": "Wikimedia user",
+        "license": "CC BY-SA 3.0",
+        "status": "needs-verification"
+      },
+      "category": "historical",
+      "unesco": true,
+      "locationZh": "四川省成都市都江堰市",
+      "locationRu": "Чэнду, городской уезд Дуцзянъянь",
+      "sourceIds": ["src-unesco-dujiangyan"]
+    },
+    {
+      "nameZh": "成都大熊猫繁育研究基地",
+      "nameRu": "Чэндуская научно-исследовательская база разведения больших панд",
+      "descZh": "成都北郊的国家级大熊猫保育、研究与教育基地，可近距离观赏大熊猫与小熊猫，是全球大熊猫保护标志性场所。",
+      "descRu": "Государственный центр охраны, исследования и просвещения по большим пандам в северном пригороде Чэнду. Здесь можно увидеть больших и малых панд — один из символов мировой кампании по их сохранению.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chengdu-pandas-d10.jpg?width=1200",
+        "altZh": "成都基地中的大熊猫",
+        "altRu": "Большие панды на чэндуской базе",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Chengdu-pandas-d10.jpg",
+        "author": "Chen Wu",
+        "license": "CC BY 2.0"
+      },
+      "category": "scenic",
+      "locationZh": "四川省成都市成华区",
+      "locationRu": "Чэнду, район Чэнхуа",
+      "sourceIds": ["src-sc-panda-base"]
+    }
+  ],
+  "nature": [
+    {
+      "nameZh": "贡嘎山",
+      "nameRu": "Гора Гунгашань (Миньяк-Гангкар)",
+      "descZh": "海拔7556米，四川第一高峰，被誉为“蜀山之王”。冰川、原始森林与多元生态系统并存。",
+      "descRu": "Высота 7556 м — высочайшая вершина Сычуани, прозванная «королём гор Шу». Сочетает ледники, древние леса и разнообразные экосистемы.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Minya%20Konka%20Northwest%20Ridge.JPG?width=1200",
+        "altZh": "贡嘎山西北山脊",
+        "altRu": "Северо-западный гребень Гунгашань",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Minya_Konka_Northwest_Ridge.JPG",
+        "author": "Bruno Engler-Pernet",
+        "license": "CC BY-SA 3.0",
+        "status": "needs-verification"
+      },
+      "type": "mountain",
+      "sourceIds": ["src-sc-gov-overview"]
+    },
+    {
+      "nameZh": "岷江",
+      "nameRu": "Река Минь (Минь-Цзян)",
+      "descZh": "长江上游主要支流，发源于岷山，自北向南穿越四川盆地，是都江堰灌溉系统的水源。",
+      "descRu": "Один из главных притоков верхней Янцзы. Берёт начало в горах Минь, течёт с севера на юг через Сычуаньскую котловину. Питает ирригационную систему Дуцзянъянь.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Min%20He%2C%20Sichuan.jpg?width=1200",
+        "altZh": "岷江风景",
+        "altRu": "Пейзаж реки Минь",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Min_He,_Sichuan.jpg",
+        "author": "Wikimedia user",
+        "license": "CC BY-SA 3.0",
+        "status": "needs-verification"
+      },
+      "type": "river",
+      "sourceIds": ["src-sc-gov-overview"]
+    },
+    {
+      "nameZh": "稻城亚丁",
+      "nameRu": "Заповедник Ядин (Даочэн)",
+      "descZh": "甘孜藏族自治州稻城县境内，被誉为“最后的香格里拉”。仙乃日、央迈勇、夏诺多吉三座神山环抱高山湖泊与草甸。",
+      "descRu": "Расположен в уезде Даочэн Гарзе-Тибетского автономного округа. Прозван «последней Шангри-Ла». Три священные горы — Сяньнайжи, Янмайюн и Сянодоцзи — окружают высокогорные озёра и луга.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yading%20Nature%20Reserve.jpg?width=1200",
+        "altZh": "稻城亚丁三神山",
+        "altRu": "Три священные горы Даочэн-Ядин",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yading_Nature_Reserve.jpg",
+        "author": "uncertain — verify on file page",
+        "license": "uncertain",
+        "status": "needs-verification"
+      },
+      "type": "reserve",
+      "sourceIds": ["src-sc-gov-overview"]
+    },
+    {
+      "nameZh": "黄龙",
+      "nameRu": "Природный парк Хуанлун",
+      "descZh": "位于阿坝藏族羌族自治州，钙华彩池、雪山森林并立，与九寨沟同被列入世界自然遗产名录（1992）。",
+      "descRu": "Расположен в Аба-Тибетско-Цянском авт. округе. Травертиновые «золотые драконы», заснеженные вершины и хвойные леса. Вместе с Цзючжайгоу включён в список ЮНЕСКО как природное наследие в 1992 году.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Huanglong%20Calcite%20Pools.jpg?width=1200",
+        "altZh": "黄龙钙华池",
+        "altRu": "Травертиновые озёра Хуанлуна",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Huanglong_Calcite_Pools.jpg",
+        "author": "uncertain — verify on file page",
+        "license": "uncertain",
+        "status": "needs-verification"
+      },
+      "type": "reserve",
+      "sourceIds": ["src-unesco-huanglong"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-sc-gov-overview",
+      "titleZh": "四川省人民政府 — 省情概况",
+      "titleRu": "Народное правительство Сычуани — Общие сведения",
+      "url": "https://www.sc.gov.cn/",
+      "publisher": "四川省人民政府",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-sc-stats-2023",
+      "titleZh": "四川省统计局 — 2023年统计公报",
+      "titleRu": "Бюро статистики Сычуани — Бюллетень за 2023 год",
+      "url": "https://tjj.sc.gov.cn/",
+      "publisher": "四川省统计局",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-sc-history-wp",
+      "titleZh": "维基百科 — 四川历史",
+      "titleRu": "Википедия — История Сычуани",
+      "url": "https://zh.wikipedia.org/wiki/四川省#历史",
+      "publisher": "Wikipedia",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-sc-sanxingdui",
+      "titleZh": "三星堆博物馆官网",
+      "titleRu": "Официальный сайт музея Саньсиндуй",
+      "url": "https://www.sxd.cn/",
+      "publisher": "Sanxingdui Museum",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-unesco-dujiangyan",
+      "titleZh": "UNESCO 世界遗产 — 青城山-都江堰",
+      "titleRu": "ЮНЕСКО — Цинчэншань и Дуцзянъянь",
+      "url": "https://whc.unesco.org/en/list/1001/",
+      "publisher": "UNESCO World Heritage Centre",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-unesco-emei",
+      "titleZh": "UNESCO 世界遗产 — 峨眉山与乐山大佛",
+      "titleRu": "ЮНЕСКО — Эмэйшань и Большой Будда Лэшаня",
+      "url": "https://whc.unesco.org/en/list/779/",
+      "publisher": "UNESCO World Heritage Centre",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-unesco-jiuzhaigou",
+      "titleZh": "UNESCO 世界遗产 — 九寨沟",
+      "titleRu": "ЮНЕСКО — Цзючжайгоу",
+      "url": "https://whc.unesco.org/en/list/637/",
+      "publisher": "UNESCO World Heritage Centre",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-unesco-huanglong",
+      "titleZh": "UNESCO 世界遗产 — 黄龙",
+      "titleRu": "ЮНЕСКО — Хуанлун",
+      "url": "https://whc.unesco.org/en/list/638/",
+      "publisher": "UNESCO World Heritage Centre",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-sc-cycy",
+      "titleZh": "国家发改委 — 成渝地区双城经济圈建设规划纲要",
+      "titleRu": "ГКРР КНР — Программа строительства двойной агломерации Чэнду–Чунцин",
+      "url": "https://www.ndrc.gov.cn/",
+      "publisher": "中国国家发展和改革委员会",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-sc-cuisine",
+      "titleZh": "四川烹饪高等专科学校 — 川菜文化",
+      "titleRu": "Сычуаньский институт кулинарии — Культура сычуаньской кухни",
+      "url": "https://www.scchef.edu.cn/",
+      "publisher": "四川烹饪高等专科学校",
+      "accessedDate": "2025-12-01",
+      "status": "needs-verification"
+    },
+    {
+      "id": "src-sc-panda-base",
+      "titleZh": "成都大熊猫繁育研究基地官网",
+      "titleRu": "Официальный сайт чэндуской базы разведения панд",
+      "url": "https://www.panda.org.cn/",
+      "publisher": "成都大熊猫繁育研究基地",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    }
+  ]
+}

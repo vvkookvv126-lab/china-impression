@@ -1,0 +1,684 @@
+{
+  "slug": "yunnan",
+  "nameZh": "云南省",
+  "nameRu": "Юньнань",
+  "regionZh": "西南地区",
+  "regionRu": "Юго-Западный Китай",
+  "heroImage": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1%20lijiang%20old%20town%20night.jpg?width=1600",
+    "altZh": "丽江古城夜景",
+    "altRu": "Старый город Лицзян ночью",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:1_lijiang_old_town_night.jpg",
+    "author": "Chensiyuan",
+    "license": "CC BY-SA 4.0"
+  },
+  "summary": {
+    "zh": "云南省位于中国西南边陲，与缅甸、老挝、越南接壤，是中国民族最多的省份，拥有壮丽的雪山、高原湖泊、热带雨林及丰富多元的少数民族文化。",
+    "ru": "Провинция Юньнань расположена на юго-западной границе Китая, граничит с Мьянмой, Лаосом и Вьетнамом. Это самая многонациональная провинция страны: величественные снежные вершины, высокогорные озёра, тропические леса и многоцветная культура нацменьшинств."
+  },
+  "basicInfo": {
+    "administrativeLevelZh": "省",
+    "administrativeLevelRu": "провинция",
+    "area": {
+      "km2": 394100,
+      "noteZh": "约39.41万平方公里",
+      "noteRu": "около 394 100 км²"
+    },
+    "population": {
+      "count": 46930000,
+      "year": 2023,
+      "sourceIds": ["src-yn-stats-2023"]
+    },
+    "capitalZh": "昆明市",
+    "capitalRu": "город Куньмин",
+    "sourceIds": ["src-yn-gov-overview", "src-yn-stats-2023"]
+  },
+  "history": {
+    "introZh": "云南古称“滇”，自战国楚将庄𫏋入滇起，逐步进入中原王朝视野。汉武帝设益州郡，唐宋时期南诏、大理国相继兴起，元代设云南行省并沿用至今，是中国西南多民族交融的重要走廊。",
+    "introRu": "Юньнань (древнее название «Дянь») вошла в орбиту центральных династий с похода чуского полководца Чжуан Цяо в эпоху Чжаньго. Император У-ди основал здесь округ Ичжоу. При династиях Тан и Сун существовали государства Наньчжао и Дали; в эпоху Юань создан административный регион Юньнань, сохраняющий это название и сегодня. Регион — важный коридор межнационального взаимодействия Юго-Запада Китая.",
+    "timeline": [
+      {
+        "year": "前277",
+        "yearLabelZh": "约公元前3世纪",
+        "yearLabelRu": "около III века до н. э.",
+        "titleZh": "庄𫏋入滇",
+        "titleRu": "Поход Чжуан Цяо в Дянь",
+        "descZh": "楚国将军庄𫏋率军入滇，建立滇王国，云南首次进入华夏文献记载。",
+        "descRu": "Чуский полководец Чжуан Цяо привёл войска в Дянь и основал царство Дянь — первое упоминание Юньнани в китайских письменных источниках.",
+        "sourceIds": ["src-yn-history-wp"]
+      },
+      {
+        "year": "738",
+        "titleZh": "南诏建国",
+        "titleRu": "Основание государства Наньчжао",
+        "descZh": "皮逻阁统一六诏，建立南诏政权，定都太和城（今大理），与唐朝既有联姻又多次冲突，是西南最具影响的地方政权之一。",
+        "descRu": "Пилоге объединил шесть «чжао» и создал государство Наньчжао со столицей в Тайхэ (ныне Дали). Поддерживал брачные союзы и неоднократно вступал в конфликты с империей Тан, став одним из влиятельнейших юго-западных государств.",
+        "sourceIds": ["src-yn-history-wp"]
+      },
+      {
+        "year": "937",
+        "titleZh": "大理国",
+        "titleRu": "Государство Дали",
+        "descZh": "段思平建立大理国，传位22代，南宋以前与中原政权时通时分，塑造了今日白族文化与大理古城。",
+        "descRu": "Дуань Сыпин основал государство Дали, правившее 22 поколения. До эпохи Южной Сун оно поддерживало периодические связи с центральным Китаем. Эта эпоха сформировала культуру народности бай и облик старого города Дали.",
+        "sourceIds": ["src-yn-history-wp"]
+      },
+      {
+        "year": "1276",
+        "titleZh": "元设云南行省",
+        "titleRu": "Создание Юньнаньского регионального правительства при Юань",
+        "descZh": "元世祖忽必烈平定大理后设立云南行省，由赛典赤·赡思丁治理，开启云南纳入中央王朝直接管辖的新阶段。",
+        "descRu": "После покорения Дали император Хубилай учредил Юньнаньское региональное правительство, во главе которого стал Сайид Аджалл Шамс ад-Дин. Юньнань впервые перешла под прямое управление центральной империи.",
+        "sourceIds": ["src-yn-history-wp"]
+      },
+      {
+        "year": "1937—1945",
+        "titleZh": "西南联大与滇缅公路",
+        "titleRu": "Юго-Западный объединённый университет и Бирманская дорога",
+        "descZh": "抗日战争时期北大、清华、南开内迁昆明组成西南联大；滇缅公路成为中国对外抗战物资生命线。",
+        "descRu": "В годы войны сопротивления Японии Пекинский, Цинхуа и Нанькайский университеты эвакуировались в Куньмин и образовали Юго-Западный объединённый университет. Бирманская дорога стала «линией жизни» — главным маршрутом военной помощи Китаю.",
+        "sourceIds": ["src-yn-history-wp"]
+      }
+    ]
+  },
+  "modernDevelopment": {
+    "introZh": "云南是中国面向南亚东南亚的辐射中心，依托区位、资源与生态优势，重点发展高原特色农业、生物医药、清洁能源、旅游与跨境物流。",
+    "introRu": "Юньнань — китайский «излучающий центр» в направлении Южной и Юго-Восточной Азии. Опираясь на географию, природные ресурсы и экосистемы, провинция развивает горное сельское хозяйство, биомедицину, чистую энергетику, туризм и трансграничную логистику.",
+    "items": [
+      {
+        "titleZh": "面向南亚东南亚辐射中心",
+        "titleRu": "Центр экономического влияния на Южную и Юго-Восточную Азию",
+        "descZh": "中老铁路、中缅油气管道、中越通道使昆明成为连接东南亚的重要枢纽。",
+        "descRu": "Железная дорога Китай–Лаос, нефте- и газопроводы Китай–Мьянма и коридор Китай–Вьетнам делают Куньмин ключевым узлом, связывающим Китай с Юго-Восточной Азией.",
+        "category": "infrastructure",
+        "sourceIds": ["src-yn-china-laos"]
+      },
+      {
+        "titleZh": "高原特色农业",
+        "titleRu": "Горное сельское хозяйство",
+        "descZh": "云南是中国最大花卉、咖啡、普洱茶、烟草和野生菌产区之一，斗南花市为亚洲最大鲜切花交易中心。",
+        "descRu": "Один из крупнейших в Китае производителей цветов, кофе, чая пуэр, табака и дикорастущих грибов. Цветочный рынок Доунань — крупнейший в Азии центр оптовой торговли срезанными цветами.",
+        "category": "economy",
+        "sourceIds": ["src-yn-gov-overview"]
+      },
+      {
+        "titleZh": "生物医药与生物多样性",
+        "titleRu": "Биомедицина и биоразнообразие",
+        "descZh": "云南是中国生物多样性最丰富的省份之一，三七、天麻等中药材闻名，疫苗、生物制品产业快速发展。",
+        "descRu": "Одна из самых биоразнообразных провинций Китая. Известны лекарственные растения (саньци, гастродия). Быстро развиваются производство вакцин и биопрепаратов.",
+        "category": "tech",
+        "sourceIds": ["src-yn-gov-overview"]
+      },
+      {
+        "titleZh": "清洁能源与旅游",
+        "titleRu": "Чистая энергетика и туризм",
+        "descZh": "金沙江、澜沧江流域水电站群规模庞大；丽江、大理、西双版纳是国内外热门旅游目的地。",
+        "descRu": "Огромные каскады ГЭС на реках Цзиньша и Ланьцан. Лицзян, Дали и Сишуанбаньна — популярные туристические направления.",
+        "category": "infrastructure",
+        "sourceIds": ["src-yn-gov-overview"]
+      }
+    ]
+  },
+  "food": [
+    {
+      "nameZh": "过桥米线",
+      "nameRu": "«Лапша через мост» (Гоцяо мисянь)",
+      "descZh": "源自蒙自的云南名小吃，由滚烫的鸡油高汤、生鸡肉片、米线与多种菜码现场组合而成，相传是为送饭过桥不冷而创。",
+      "descRu": "Знаменитая закуска Юньнани из города Мэнцзы. На стол подают раскалённый куриный бульон с курячьим жиром, ломтики сырой курицы, рисовую лапшу и набор овощей — всё соединяется на месте. Согласно легенде, блюдо придумали, чтобы еда не остывала по пути через мост.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crossing%20the%20Bridge%20Rice%20Noodles%20in%20Mengzi%20%2820200126132350%29.jpg?width=1000",
+        "altZh": "过桥米线",
+        "altRu": "Лапша через мост",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Crossing_the_Bridge_Rice_Noodles_in_Mengzi_(20200126132350).jpg",
+        "author": "N509FZ",
+        "license": "CC BY-SA 4.0"
+      },
+      "tags": ["米线", "经典"],
+      "sourceIds": ["src-yn-cuisine"]
+    },
+    {
+      "nameZh": "汽锅鸡",
+      "nameRu": "Цигоцзи — курица в паровом горшочке",
+      "descZh": "用建水紫陶汽锅蒸制，蒸汽通过中央烟囱凝结为汤汁，鸡肉鲜嫩，可加入三七、天麻等药材。",
+      "descRu": "Готовится в фиолетовой керамической пароварке из города Цзяньшуй: пар поднимается через центральный «дымоход» и конденсируется в бульон. Курятина получается нежной; часто добавляют травы саньци или гастродию.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steam%20pot%20chicken.jpg?width=1000",
+        "altZh": "汽锅鸡",
+        "altRu": "Цигоцзи",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Steam_pot_chicken.jpg",
+        "author": "uncertain — verify on file page",
+        "license": "uncertain",
+        "status": "needs-verification"
+      },
+      "tags": ["药膳", "汤羹"],
+      "sourceIds": ["src-yn-cuisine"]
+    },
+    {
+      "nameZh": "宣威火腿",
+      "nameRu": "Сюньвэйский окорок",
+      "descZh": "云南三大名腿之一，产自宣威市，皮薄肉嫩、香味浓郁，与金华火腿、如皋火腿并称“中国三大火腿”。",
+      "descRu": "Один из трёх знаменитых сортов вяленого окорока в Юньнани, производится в городе Сюньвэй. Тонкая кожица, нежное мясо, насыщенный аромат. Наряду с цзиньхуаским и жуцзяоским считается одним из «трёх великих окороков Китая».",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xuanwei%20ham.jpg?width=1000",
+        "altZh": "宣威火腿",
+        "altRu": "Сюньвэйский окорок",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Xuanwei_ham.jpg",
+        "author": "uncertain — verify on file page",
+        "license": "uncertain",
+        "status": "needs-verification"
+      },
+      "tags": ["腌制", "肉类"],
+      "sourceIds": ["src-yn-cuisine"]
+    },
+    {
+      "nameZh": "野生菌火锅",
+      "nameRu": "Хот-пот с дикорастущими грибами",
+      "descZh": "云南拥有900余种食用菌，雨季野菌火锅集牛肝菌、松茸、鸡枞菌等为一锅，鲜美难忘。",
+      "descRu": "В Юньнани произрастает более 900 видов съедобных грибов. В сезон дождей готовят хот-пот, в котором сочетаются белые грибы, мацутакэ, термитомицеты и многие другие — невероятно ароматный.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yunnan%20wild%20mushroom%20hotpot.jpg?width=1000",
+        "altZh": "云南野生菌火锅",
+        "altRu": "Грибной хот-пот Юньнани",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yunnan_wild_mushroom_hotpot.jpg",
+        "author": "uncertain — verify on file page",
+        "license": "uncertain",
+        "status": "needs-verification"
+      },
+      "tags": ["火锅", "山珍"],
+      "sourceIds": ["src-yn-cuisine"]
+    },
+    {
+      "nameZh": "鲜花饼",
+      "nameRu": "Пирожки с цветами розы",
+      "descZh": "以云南可食用玫瑰为馅，外皮酥香，是昆明、大理常见的伴手礼，体现“鲜花入馔”的云南风俗。",
+      "descRu": "Начинка — съедобная роза из Юньнани, корочка тонкая и хрустящая. Популярный сувенир из Куньмина и Дали, отражает юньнаньскую традицию использования цветов в кухне.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yunnan%20rose%20cake.jpg?width=1000",
+        "altZh": "鲜花饼",
+        "altRu": "Пирожки с розой",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yunnan_rose_cake.jpg",
+        "author": "uncertain — verify on file page",
+        "license": "uncertain",
+        "status": "needs-verification"
+      },
+      "tags": ["甜点", "伴手礼"],
+      "sourceIds": ["src-yn-cuisine"]
+    }
+  ],
+  "transport": {
+    "introZh": "云南交通以昆明为核心，铁路、公路、水路、航空与跨境通道并举，2021年中老铁路建成后，与东南亚的铁路联通跨入新时代。",
+    "introRu": "Транспортная сеть Юньнани сосредоточена вокруг Куньмина: железные и автомобильные дороги, водные и воздушные пути и трансграничные коридоры. С запуском в 2021 году железной дороги Китай–Лаос провинция вступила в новую эру связи с Юго-Восточной Азией.",
+    "airports": [
+      {
+        "nameZh": "昆明长水国际机场",
+        "nameRu": "Международный аэропорт Куньмин Чаншуй",
+        "codeIATA": "KMG",
+        "codeICAO": "ZPPP",
+        "noteZh": "中国面向南亚东南亚的核心枢纽，连接东南亚多国直飞航线。",
+        "noteRu": "Главный узел Китая для южно- и юго-восточно-азиатских направлений с прямыми рейсами во многие страны региона."
+      },
+      {
+        "nameZh": "丽江三义国际机场",
+        "nameRu": "Международный аэропорт Лицзян Саньи",
+        "codeIATA": "LJG",
+        "codeICAO": "ZPLJ",
+        "noteZh": "服务丽江、香格里拉等旅游热点。",
+        "noteRu": "Обслуживает туристические направления Лицзян и Шангри-Ла."
+      }
+    ],
+    "railwayStations": [
+      {
+        "nameZh": "昆明南站",
+        "nameRu": "Южный вокзал Куньмина",
+        "noteZh": "沪昆、云桂、中老高铁/铁路汇集点。",
+        "noteRu": "Узел магистралей Шанхай–Куньмин, Юньнань–Гуйчжоу–Гуанси и линии Китай–Лаос."
+      },
+      {
+        "nameZh": "昆明站",
+        "nameRu": "Вокзал Куньмин",
+        "noteZh": "传统普速车站，承担主要常规列车业务。",
+        "noteRu": "Старый вокзал, обслуживает обычные пассажирские поезда."
+      },
+      {
+        "nameZh": "中老铁路（昆明—万象）",
+        "nameRu": "Железная дорога Китай–Лаос (Куньмин — Вьентьян)",
+        "noteZh": "2021年12月通车，长1035公里，是“一带一路”标志性工程。",
+        "noteRu": "Открыта в декабре 2021 года, протяжённость 1 035 км. Знаковый проект инициативы «Один пояс — один путь»."
+      },
+      {
+        "nameZh": "大理站、丽江站",
+        "nameRu": "Вокзалы Дали и Лицзян",
+        "noteZh": "服务滇西旅游线，列车直达昆明。",
+        "noteRu": "Обслуживают западно-юньнаньские туристические маршруты, поезда идут до Куньмина."
+      }
+    ],
+    "urbanTransport": [
+      {
+        "nameZh": "昆明地铁",
+        "nameRu": "Метро Куньмина",
+        "descZh": "目前运营线路6条，串联机场、长水方向以及主要客流走廊。",
+        "descRu": "На сегодняшний день действуют 6 линий, связывающих аэропорт Чаншуй с основными пассажирскими коридорами."
+      },
+      {
+        "nameZh": "公共汽车",
+        "nameRu": "Городские автобусы",
+        "descZh": "覆盖昆明、大理、丽江等主要城市，旅游城市通常另设旅游专线。",
+        "descRu": "Охватывают Куньмин, Дали, Лицзян и другие крупные города. В туристических центрах часто действуют специальные туристические маршруты."
+      },
+      {
+        "nameZh": "城际客运",
+        "nameRu": "Междугородний транспорт",
+        "descZh": "公路是连接山区州县的主力，行程时间因山势变化较大。",
+        "descRu": "Автодороги — основной транспорт между горными префектурами. Время в пути сильно зависит от рельефа."
+      },
+      {
+        "nameZh": "水运与索道",
+        "nameRu": "Водный транспорт и канатные дороги",
+        "descZh": "洱海、抚仙湖、泸沽湖均有游船；玉龙雪山、苍山等景区设有索道。",
+        "descRu": "По озёрам Эрхай, Фусянь и Лугу ходят прогулочные суда. На горах Юйлун, Цаншань и других проложены канатные дороги."
+      }
+    ],
+    "travelTips": [
+      {
+        "tipZh": "云南海拔差异大，从西双版纳热带到香格里拉高原，需准备多季节衣物。",
+        "tipRu": "В Юньнани большие перепады высот: от тропической Сишуанбаньны до высокогорной Шангри-Ла. Возьмите одежду для разных сезонов."
+      },
+      {
+        "tipZh": "雨季（6—9月）山区可能滑坡，请关注气象预警。",
+        "tipRu": "В сезон дождей (июнь–сентябрь) в горах возможны оползни — следите за метеосводками."
+      },
+      {
+        "tipZh": "野生菌虽美味但有毒种类多，请勿在路边自行采食。",
+        "tipRu": "Дикорастущие грибы вкусны, но многие виды ядовиты. Не собирайте их самостоятельно вдоль дорог."
+      },
+      {
+        "tipZh": "前往边境县市旅行需关注边境管理与跨境健康规定。",
+        "tipRu": "При поездке в приграничные уезды учитывайте правила пограничного контроля и санитарного режима."
+      }
+    ],
+    "futureApiReady": true,
+    "possibleApis": ["高德地图 API", "百度地图 API", "12306 公开数据"]
+  },
+  "cities": [
+    {
+      "nameZh": "昆明市",
+      "nameRu": "Куньмин",
+      "pinyin": "Kunming",
+      "descZh": "云南省会，“春城”，海拔约1900米，气候四季如春，是面向东南亚的国际枢纽。",
+      "descRu": "Столица Юньнани, «Город вечной весны». Высота около 1 900 м, мягкий климат круглый год. Международный узел в направлении Юго-Восточной Азии.",
+      "isCapital": true,
+      "sourceIds": ["src-yn-gov-overview"]
+    },
+    {
+      "nameZh": "大理白族自治州",
+      "nameRu": "Дали-Байский автономный округ",
+      "pinyin": "Dali",
+      "descZh": "苍山洱海间的古城，白族文化中心，南诏与大理国的政治文化遗产丰富。",
+      "descRu": "Старинный город между горой Цаншань и озером Эрхай, центр культуры народности бай и наследия государств Наньчжао и Дали.",
+      "sourceIds": ["src-yn-gov-overview"]
+    },
+    {
+      "nameZh": "丽江市",
+      "nameRu": "Лицзян",
+      "pinyin": "Lijiang",
+      "descZh": "纳西族聚居地，丽江古城为世界文化遗产，毗邻玉龙雪山。",
+      "descRu": "Место расселения народности наси. Старый город Лицзян — объект Всемирного культурного наследия, рядом — гора Юйлун (Нефритового дракона).",
+      "sourceIds": ["src-unesco-lijiang"]
+    },
+    {
+      "nameZh": "迪庆藏族自治州（香格里拉）",
+      "nameRu": "Дицин-Тибетский авт. округ (Шангри-Ла)",
+      "pinyin": "Diqing/Shangri-La",
+      "descZh": "藏族聚居高原地带，松赞林寺、普达措国家公园等具有藏区雪域风情。",
+      "descRu": "Высокогорный округ с тибетским населением. Монастырь Сонгцанлин и национальный парк Пудацо передают атмосферу снежных земель Тибета.",
+      "sourceIds": ["src-yn-gov-overview"]
+    },
+    {
+      "nameZh": "西双版纳傣族自治州",
+      "nameRu": "Сишуанбаньна-Тайский авт. округ",
+      "pinyin": "Xishuangbanna",
+      "descZh": "中国少有的热带雨林区，傣族泼水节文化代表，毗邻老挝、缅甸。",
+      "descRu": "Один из немногих в Китае регионов тропических лесов. Центр культуры народности дай, в том числе праздника обливания водой. Граничит с Лаосом и Мьянмой.",
+      "sourceIds": ["src-yn-gov-overview"]
+    },
+    {
+      "nameZh": "玉溪市",
+      "nameRu": "Юйси",
+      "pinyin": "Yuxi",
+      "descZh": "“云烟之乡”，红塔集团总部地，抚仙湖为我国蓄水量最大的深水湖泊之一。",
+      "descRu": "«Юньнаньский табачный край», штаб-квартира корпорации Хунта. Здесь расположено озеро Фусянь — одно из крупнейших по объёму глубоководных озёр Китая."
+    },
+    {
+      "nameZh": "红河哈尼族彝族自治州",
+      "nameRu": "Хунхэ-Хани-Ийский авт. округ",
+      "pinyin": "Honghe",
+      "descZh": "元阳梯田所在地，哈尼族梯田景观为世界文化遗产；建水紫陶享誉中外。",
+      "descRu": "Здесь террасы Юаньян — объект Всемирного культурного наследия (агроландшафт народности хани). Знаменита и фиолетовая керамика из Цзяньшуй.",
+      "sourceIds": ["src-unesco-honghe"]
+    },
+    {
+      "nameZh": "保山市",
+      "nameRu": "Баошань",
+      "pinyin": "Baoshan",
+      "descZh": "腾冲火山地热与高黎贡山生态资源丰富，毗邻缅甸的边境名城。",
+      "descRu": "Город при границе с Мьянмой. Богат вулканическим и геотермальным наследием Тэнчуна и экосистемой хребта Гаолигуншань."
+    },
+    {
+      "nameZh": "曲靖市",
+      "nameRu": "Цюйцзин",
+      "pinyin": "Qujing",
+      "descZh": "云南第二大城市，珠江源头，宣威火腿原产地。",
+      "descRu": "Второй по величине город Юньнани, исток Жемчужной реки, родина сюньвэйского окорока."
+    },
+    {
+      "nameZh": "楚雄彝族自治州",
+      "nameRu": "Чусюн-Ийский авт. округ",
+      "pinyin": "Chuxiong",
+      "descZh": "彝族文化中心，元谋人化石发现地，是云南古人类研究重镇。",
+      "descRu": "Центр культуры народности и. Здесь найдены окаменелости юаньмоуского человека — важная база изучения древних людей Юньнани."
+    }
+  ],
+  "attractions": [
+    {
+      "nameZh": "丽江古城",
+      "nameRu": "Старый город Лицзян",
+      "descZh": "纳西族民居与水系相融的山城，1997年列入世界文化遗产，是中国少数民族传统建筑保存最完整的古城之一。",
+      "descRu": "Горный город, где жилища народности наси переплетаются с системой каналов. В 1997 году внесён в список ЮНЕСКО — один из наиболее цельно сохранившихся традиционных нацменьшинских городов Китая.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1%20lijiang%20old%20town%20night.jpg?width=1200",
+        "altZh": "丽江古城夜景",
+        "altRu": "Старый город Лицзян ночью",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:1_lijiang_old_town_night.jpg",
+        "author": "Chensiyuan",
+        "license": "CC BY-SA 4.0"
+      },
+      "category": "cultural",
+      "unesco": true,
+      "locationZh": "云南省丽江市古城区",
+      "locationRu": "Лицзян, район Гучэн",
+      "sourceIds": ["src-unesco-lijiang"]
+    },
+    {
+      "nameZh": "石林（路南石林）",
+      "nameRu": "Каменный лес (Шилинь)",
+      "descZh": "“天下第一奇观”，是世界上典型的喀斯特地貌之一，2007年作为“中国南方喀斯特”一部分列入世界自然遗产。",
+      "descRu": "«Первое чудо света» среди карстовых ландшафтов. В 2007 году включён в список ЮНЕСКО как часть «Карста Южного Китая».",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shilin%20Yunnan%20China%20Shilin-Stone-Forest-01.jpg?width=1200",
+        "altZh": "石林典型喀斯特石柱",
+        "altRu": "Карстовые столбы Шилиня",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Shilin_Yunnan_China_Shilin-Stone-Forest-01.jpg",
+        "author": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0"
+      },
+      "category": "scenic",
+      "unesco": true,
+      "locationZh": "云南省昆明市石林彝族自治县",
+      "locationRu": "Куньмин, Шилинь-Ийский автономный уезд",
+      "sourceIds": ["src-unesco-stone-forest"]
+    },
+    {
+      "nameZh": "虎跳峡",
+      "nameRu": "Ущелье Прыжка тигра",
+      "descZh": "金沙江穿越玉龙雪山与哈巴雪山之间，最窄处仅约30米，是世界上最深、最壮丽的峡谷之一。",
+      "descRu": "Река Цзиньша пробивается между горой Юйлун и Хабашань. В самом узком месте всего около 30 м — одно из самых глубоких и впечатляющих ущелий мира.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiger%20Leaping%20Gorge.jpg?width=1200",
+        "altZh": "虎跳峡景观",
+        "altRu": "Ущелье Прыжка тигра",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Tiger_Leaping_Gorge.jpg",
+        "author": "Wikimedia user",
+        "license": "CC BY-SA 3.0",
+        "status": "needs-verification"
+      },
+      "category": "scenic",
+      "locationZh": "云南省丽江市玉龙纳西族自治县",
+      "locationRu": "Лицзян, Юйлун-Насийский автономный уезд",
+      "sourceIds": ["src-yn-gov-overview"]
+    },
+    {
+      "nameZh": "元阳哈尼梯田",
+      "nameRu": "Террасы Юаньян (хани)",
+      "descZh": "哈尼族世代耕作形成的梯田景观，2013年列入世界文化遗产，被称为“大地雕刻”。",
+      "descRu": "Террасированные поля, созданные народностью хани на протяжении многих поколений. В 2013 году включены в список ЮНЕСКО, прозваны «скульптурой земли».",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yuanyang%20Hani%20Rice%20Terraces%20at%20Sunrise.jpg?width=1200",
+        "altZh": "日出时的元阳梯田",
+        "altRu": "Террасы Юаньян на рассвете",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yuanyang_Hani_Rice_Terraces_at_Sunrise.jpg",
+        "author": "Wikimedia user",
+        "license": "CC BY-SA 4.0",
+        "status": "needs-verification"
+      },
+      "category": "cultural",
+      "unesco": true,
+      "locationZh": "云南省红河哈尼族彝族自治州元阳县",
+      "locationRu": "Хунхэ-Хани-Ийский авт. округ, уезд Юаньян",
+      "sourceIds": ["src-unesco-honghe"]
+    },
+    {
+      "nameZh": "崇圣寺三塔（大理）",
+      "nameRu": "Три пагоды храма Чуншэн (Дали)",
+      "descZh": "建于南诏、大理国时期，中塔高69米，象征大理千年佛教文化与白族信仰中心。",
+      "descRu": "Построены при государствах Наньчжао и Дали. Высота центральной пагоды 69 м. Символ тысячелетней буддийской традиции Дали и центра веры народности бай.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Three%20Pagodas%20of%20the%20Chongsheng%20Temple.jpg?width=1200",
+        "altZh": "崇圣寺三塔",
+        "altRu": "Три пагоды Чуншэн",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Three_Pagodas_of_the_Chongsheng_Temple.jpg",
+        "author": "uncertain — verify on file page",
+        "license": "uncertain",
+        "status": "needs-verification"
+      },
+      "category": "religious",
+      "locationZh": "云南省大理市",
+      "locationRu": "Дали",
+      "sourceIds": ["src-yn-gov-overview"]
+    },
+    {
+      "nameZh": "西双版纳热带雨林",
+      "nameRu": "Тропические леса Сишуанбаньны",
+      "descZh": "中国少有的热带雨林生态系统，拥有亚洲象、犀鸟等珍稀动植物，傣族民俗与生态旅游交织。",
+      "descRu": "Один из немногих в Китае ареалов тропического дождевого леса. Здесь обитают азиатские слоны, носороги-гангалы и другие редкие виды; туризм связан с культурой народности дай.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xishuangbanna%2C%20March%202000%2005.jpg?width=1200",
+        "altZh": "西双版纳热带森林",
+        "altRu": "Тропический лес Сишуанбаньна",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Xishuangbanna,_March_2000_05.jpg",
+        "author": "Yongxinge",
+        "license": "CC BY-SA 3.0",
+        "status": "needs-verification"
+      },
+      "category": "scenic",
+      "locationZh": "云南省西双版纳傣族自治州",
+      "locationRu": "Сишуанбаньна-Тайский авт. округ",
+      "sourceIds": ["src-yn-gov-overview"]
+    }
+  ],
+  "nature": [
+    {
+      "nameZh": "玉龙雪山",
+      "nameRu": "Гора Юйлун (Нефритового дракона)",
+      "descZh": "海拔5596米，纳西族圣山，13座山峰终年积雪，是云南最具标志性的雪山之一。",
+      "descRu": "Высота 5596 м. Священная гора народности наси: 13 пиков покрыты снегом круглый год — одна из самых знаковых снежных вершин Юньнани.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lijiang%20Yunnan%20China%20Jade-Dragon-Snow-Mountain-01.jpg?width=1200",
+        "altZh": "玉龙雪山远景",
+        "altRu": "Панорама Юйлун (Нефритовой) горы",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_China_Jade-Dragon-Snow-Mountain-01.jpg",
+        "author": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0"
+      },
+      "type": "mountain",
+      "sourceIds": ["src-yn-gov-overview"]
+    },
+    {
+      "nameZh": "梅里雪山",
+      "nameRu": "Священная гора Мэйли (Кавагэбо)",
+      "descZh": "迪庆境内云南第一高峰，主峰卡瓦格博海拔6740米，至今未有人成功登顶，是藏传佛教神山。",
+      "descRu": "Высочайшая вершина Юньнани в Дицине. Главный пик Кавагэбо — 6 740 м. До сих пор не покорён; священная гора тибетского буддизма.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meili%20Snow%20Mountains%20-%20R0010879.jpg?width=1200",
+        "altZh": "梅里雪山雪峰",
+        "altRu": "Заснеженная вершина Кавагэбо",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Meili_Snow_Mountains_-_R0010879.jpg",
+        "author": "Wikimedia user",
+        "license": "CC BY-SA 4.0",
+        "status": "needs-verification"
+      },
+      "type": "mountain",
+      "sourceIds": ["src-yn-gov-overview"]
+    },
+    {
+      "nameZh": "洱海",
+      "nameRu": "Озеро Эрхай",
+      "descZh": "大理白族自治州内的高原湖泊，面积约256平方公里，因形似耳朵得名，是大理盆地的生态核心。",
+      "descRu": "Высокогорное озеро в Дали-Байском авт. округе площадью около 256 км². Название происходит от формы, напоминающей ухо. Ядро экосистемы Далийской котловины.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erhai%20Lake%20Dali%2007.JPG?width=1200",
+        "altZh": "洱海风光",
+        "altRu": "Озеро Эрхай",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Erhai_Lake_Dali_07.JPG",
+        "author": "Wikimedia user",
+        "license": "CC BY-SA 3.0",
+        "status": "needs-verification"
+      },
+      "type": "lake",
+      "sourceIds": ["src-yn-gov-overview"]
+    },
+    {
+      "nameZh": "怒江",
+      "nameRu": "Река Ну (Салуин)",
+      "descZh": "发源于青藏高原唐古拉山，自北向南穿越云南西部峡谷，流入缅甸后称萨尔温江，沿途高山峡谷景观壮丽。",
+      "descRu": "Берёт начало в горах Тангула на Тибетском нагорье, течёт с севера на юг по западной Юньнани и продолжается как Салуин в Мьянме. Поразительные горно-каньонные пейзажи на всём пути.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nujiang%20canyon.jpg?width=1200",
+        "altZh": "怒江峡谷",
+        "altRu": "Каньон реки Ну",
+        "imageSourceName": "Wikimedia Commons",
+        "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Nujiang_canyon.jpg",
+        "author": "uncertain — verify on file page",
+        "license": "uncertain",
+        "status": "needs-verification"
+      },
+      "type": "river",
+      "sourceIds": ["src-yn-gov-overview"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-yn-gov-overview",
+      "titleZh": "云南省人民政府 — 省情概况",
+      "titleRu": "Народное правительство Юньнани — Общие сведения",
+      "url": "https://www.yn.gov.cn/",
+      "publisher": "云南省人民政府",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-yn-stats-2023",
+      "titleZh": "云南省统计局 — 2023年统计公报",
+      "titleRu": "Бюро статистики Юньнани — Бюллетень за 2023 год",
+      "url": "https://stats.yn.gov.cn/",
+      "publisher": "云南省统计局",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-yn-history-wp",
+      "titleZh": "维基百科 — 云南历史",
+      "titleRu": "Википедия — История Юньнани",
+      "url": "https://zh.wikipedia.org/wiki/云南省#历史",
+      "publisher": "Wikipedia",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-unesco-lijiang",
+      "titleZh": "UNESCO 世界遗产 — 丽江古城",
+      "titleRu": "ЮНЕСКО — Старый город Лицзян",
+      "url": "https://whc.unesco.org/en/list/811/",
+      "publisher": "UNESCO World Heritage Centre",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-unesco-stone-forest",
+      "titleZh": "UNESCO 世界遗产 — 中国南方喀斯特",
+      "titleRu": "ЮНЕСКО — Карст Южного Китая",
+      "url": "https://whc.unesco.org/en/list/1248/",
+      "publisher": "UNESCO World Heritage Centre",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-unesco-honghe",
+      "titleZh": "UNESCO 世界遗产 — 红河哈尼梯田",
+      "titleRu": "Юнеско — Хунхэ — террасы хани",
+      "url": "https://whc.unesco.org/en/list/1111/",
+      "publisher": "UNESCO World Heritage Centre",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-yn-china-laos",
+      "titleZh": "中国国家铁路集团 — 中老铁路开通",
+      "titleRu": "China State Railway Group — открытие железной дороги Китай–Лаос",
+      "url": "http://www.china-railway.com.cn/",
+      "publisher": "中国国家铁路集团",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-yn-cuisine",
+      "titleZh": "云南省烹饪协会 — 滇菜文化",
+      "titleRu": "Кулинарная ассоциация Юньнани — Культура юньнаньской кухни",
+      "url": "http://www.ynpr.org/",
+      "publisher": "云南省烹饪协会",
+      "accessedDate": "2025-12-01",
+      "status": "needs-verification"
+    },
+    {
+      "id": "src-yn-naxi-culture",
+      "titleZh": "纳西东巴文化研究院",
+      "titleRu": "Институт изучения культуры дунба народности наси",
+      "url": "http://www.ndbwh.com/",
+      "publisher": "纳西东巴文化研究院",
+      "accessedDate": "2025-12-01",
+      "status": "needs-verification"
+    },
+    {
+      "id": "src-yn-biodiversity",
+      "titleZh": "云南省生态环境厅 — 生物多样性专题",
+      "titleRu": "Управление экологии Юньнани — Биоразнообразие",
+      "url": "http://sthjt.yn.gov.cn/",
+      "publisher": "云南省生态环境厅",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "src-yn-tea-horse-road",
+      "titleZh": "茶马古道研究专题",
+      "titleRu": "Исследование Чайно-конного пути",
+      "url": "https://zh.wikipedia.org/wiki/茶马古道",
+      "publisher": "Wikipedia",
+      "accessedDate": "2025-12-01",
+      "status": "verified"
+    }
+  ]
+}
